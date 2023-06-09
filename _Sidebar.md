@@ -1,4 +1,4 @@
-## prototype
+## Prototype
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
