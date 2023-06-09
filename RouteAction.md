@@ -18,7 +18,7 @@ The router action which triggered a particular routing history change.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:65](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L65)
+[src/routes/routeSchema.ts:65](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L65)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/routes/routeSchema.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L66)
+[src/routes/routeSchema.ts:66](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L66)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[src/routes/routeSchema.ts:67](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L67)
+[src/routes/routeSchema.ts:67](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L67)

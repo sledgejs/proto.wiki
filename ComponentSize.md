@@ -20,7 +20,7 @@ General purpose list of component sizes.
 
 #### Defined in
 
-[src/components/componentSchema.ts:17](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L17)
+[src/components/componentSchema.ts:17](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L17)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:18](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L18)
+[src/components/componentSchema.ts:18](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L18)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L19)
+[src/components/componentSchema.ts:19](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L19)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L20)
+[src/components/componentSchema.ts:20](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L20)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:21](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L21)
+[src/components/componentSchema.ts:21](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L21)

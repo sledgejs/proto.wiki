@@ -39,7 +39,7 @@ no additional objects are referenced.
 
 #### Defined in
 
-[src/services/auth/authContext.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L47)
+[src/services/auth/authContext.ts:47](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L47)
 
 ## Properties
 
@@ -51,7 +51,7 @@ A locally unique identifier for the current context.
 
 #### Defined in
 
-[src/services/auth/authContext.ts:69](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L69)
+[src/services/auth/authContext.ts:69](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L69)
 
 ___
 
@@ -63,7 +63,7 @@ The authentication type of the current context.
 
 #### Defined in
 
-[src/services/auth/authContext.ts:74](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L74)
+[src/services/auth/authContext.ts:74](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L74)
 
 ___
 
@@ -76,7 +76,7 @@ or `null` if the context is of the [Anonymous](../wiki/AuthContextType#anonymous
 
 #### Defined in
 
-[src/services/auth/authContext.ts:80](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L80)
+[src/services/auth/authContext.ts:80](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L80)
 
 ___
 
@@ -89,7 +89,7 @@ or `null` if the context is of the [Anonymous](../wiki/AuthContextType#anonymous
 
 #### Defined in
 
-[src/services/auth/authContext.ts:86](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L86)
+[src/services/auth/authContext.ts:86](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L86)
 
 ## Accessors
 
@@ -106,7 +106,7 @@ Returns `true` if [type](../wiki/AuthContext#type) is set to
 
 #### Defined in
 
-[src/services/auth/authContext.ts:92](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L92)
+[src/services/auth/authContext.ts:92](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L92)
 
 ___
 
@@ -123,7 +123,7 @@ Returns `true` if [type](../wiki/AuthContext#type) is set to
 
 #### Defined in
 
-[src/services/auth/authContext.ts:100](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L100)
+[src/services/auth/authContext.ts:100](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L100)
 
 ___
 
@@ -143,4 +143,4 @@ since anonymous context are always valid and never expire.
 
 #### Defined in
 
-[src/services/auth/authContext.ts:111](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L111)
+[src/services/auth/authContext.ts:111](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L111)

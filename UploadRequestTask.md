@@ -72,7 +72,7 @@ writing the fetch spec to include progress information.
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:32](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L32)
+[src/services/api/uploadRequestTask.ts:32](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L32)
 
 ## Properties
 
@@ -88,7 +88,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -105,7 +105,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -117,7 +117,7 @@ The URL to which to upload the file.
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:51](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L51)
+[src/services/api/uploadRequestTask.ts:51](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L51)
 
 ___
 
@@ -129,7 +129,7 @@ The file to upload.
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:56](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L56)
+[src/services/api/uploadRequestTask.ts:56](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L56)
 
 ___
 
@@ -141,7 +141,7 @@ Collection of form fields to send in the multipart request.
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:61](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L61)
+[src/services/api/uploadRequestTask.ts:61](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L61)
 
 ___
 
@@ -154,7 +154,7 @@ this information becomes available.
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:69](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L69)
+[src/services/api/uploadRequestTask.ts:69](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L69)
 
 ___
 
@@ -166,7 +166,7 @@ The number of bytes that has already been transferred.
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:74](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L74)
+[src/services/api/uploadRequestTask.ts:74](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L74)
 
 ___
 
@@ -182,7 +182,7 @@ Delegate which manages all the logic for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L35)
+[src/tasks/baseTask.ts:35](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L35)
 
 ___
 
@@ -198,7 +198,7 @@ Gets a locally unique identifier for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:38](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L38)
+[src/tasks/baseTask.ts:38](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L38)
 
 ___
 
@@ -214,7 +214,7 @@ Gets the user-defined label for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L41)
+[src/tasks/baseTask.ts:41](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L41)
 
 ## Accessors
 
@@ -230,7 +230,7 @@ The ratio of uploaded to total bytes.
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:79](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L79)
+[src/services/api/uploadRequestTask.ts:79](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L79)
 
 ___
 
@@ -252,7 +252,7 @@ BaseTask.abortSignal
 
 #### Defined in
 
-[src/tasks/baseTask.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L44)
+[src/tasks/baseTask.ts:44](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L44)
 
 ___
 
@@ -272,7 +272,7 @@ BaseTask.promise
 
 #### Defined in
 
-[src/tasks/baseTask.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L49)
+[src/tasks/baseTask.ts:49](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L49)
 
 ___
 
@@ -292,7 +292,7 @@ BaseTask.status
 
 #### Defined in
 
-[src/tasks/baseTask.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L54)
+[src/tasks/baseTask.ts:54](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L54)
 
 ___
 
@@ -312,7 +312,7 @@ BaseTask.result
 
 #### Defined in
 
-[src/tasks/baseTask.ts:60](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L60)
+[src/tasks/baseTask.ts:60](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L60)
 
 ___
 
@@ -332,7 +332,7 @@ BaseTask.value
 
 #### Defined in
 
-[src/tasks/baseTask.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L66)
+[src/tasks/baseTask.ts:66](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L66)
 
 ___
 
@@ -352,7 +352,7 @@ BaseTask.error
 
 #### Defined in
 
-[src/tasks/baseTask.ts:72](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L72)
+[src/tasks/baseTask.ts:72](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L72)
 
 ___
 
@@ -372,7 +372,7 @@ BaseTask.isIdle
 
 #### Defined in
 
-[src/tasks/baseTask.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L78)
+[src/tasks/baseTask.ts:78](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L78)
 
 ___
 
@@ -392,7 +392,7 @@ BaseTask.isRunning
 
 #### Defined in
 
-[src/tasks/baseTask.ts:84](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L84)
+[src/tasks/baseTask.ts:84](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L84)
 
 ___
 
@@ -412,7 +412,7 @@ BaseTask.isCompleted
 
 #### Defined in
 
-[src/tasks/baseTask.ts:90](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L90)
+[src/tasks/baseTask.ts:90](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L90)
 
 ___
 
@@ -432,7 +432,7 @@ BaseTask.isError
 
 #### Defined in
 
-[src/tasks/baseTask.ts:96](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L96)
+[src/tasks/baseTask.ts:96](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L96)
 
 ___
 
@@ -452,7 +452,7 @@ BaseTask.isSettled
 
 #### Defined in
 
-[src/tasks/baseTask.ts:102](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L102)
+[src/tasks/baseTask.ts:102](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L102)
 
 ___
 
@@ -472,7 +472,7 @@ BaseTask.isAborted
 
 #### Defined in
 
-[src/tasks/baseTask.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L108)
+[src/tasks/baseTask.ts:108](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L108)
 
 ## Methods
 
@@ -492,7 +492,7 @@ Implementation of [executor](../wiki/BaseTask#executor) which runs the actual re
 
 #### Defined in
 
-[src/services/api/uploadRequestTask.ts:87](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/uploadRequestTask.ts#L87)
+[src/services/api/uploadRequestTask.ts:87](https://github.com/sledgejs/proto/blob/master/src/services/api/uploadRequestTask.ts#L87)
 
 ___
 
@@ -514,7 +514,7 @@ A Promise that gets resolved with the task result once the task settles.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:114](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L114)
+[src/tasks/baseTask.ts:114](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L114)
 
 ___
 
@@ -538,7 +538,7 @@ ___
 
 #### Defined in
 
-[src/tasks/baseTask.ts:132](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L132)
+[src/tasks/baseTask.ts:132](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L132)
 
 ___
 
@@ -562,4 +562,4 @@ ___
 
 #### Defined in
 
-[src/tasks/baseTask.ts:136](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L136)
+[src/tasks/baseTask.ts:136](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L136)

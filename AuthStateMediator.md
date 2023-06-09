@@ -51,7 +51,7 @@ Creates a new instance of the [AuthStateMediator](../wiki/AuthStateMediator) cla
 
 #### Defined in
 
-[src/services/auth/authStateMediator.ts:27](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateMediator.ts#L27)
+[src/services/auth/authStateMediator.ts:27](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateMediator.ts#L27)
 
 ## Properties
 
@@ -67,7 +67,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -84,7 +84,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Methods
 
@@ -104,7 +104,7 @@ Gets the current [AuthContext](../wiki/AuthContext) of the application.
 
 #### Defined in
 
-[src/services/auth/authStateMediator.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateMediator.ts#L41)
+[src/services/auth/authStateMediator.ts:41](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateMediator.ts#L41)
 
 ___
 
@@ -124,7 +124,7 @@ Gets the current [AuthState](../wiki/AuthState) of the application.
 
 #### Defined in
 
-[src/services/auth/authStateMediator.ts:48](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateMediator.ts#L48)
+[src/services/auth/authStateMediator.ts:48](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateMediator.ts#L48)
 
 ___
 
@@ -147,7 +147,7 @@ Otherwise a redirect will happen to the appropriate auth page.
 
 #### Defined in
 
-[src/services/auth/authStateMediator.ts:58](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateMediator.ts#L58)
+[src/services/auth/authStateMediator.ts:58](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateMediator.ts#L58)
 
 ___
 
@@ -174,4 +174,4 @@ is pushed to the current application.
 
 #### Defined in
 
-[src/services/auth/authStateMediator.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateMediator.ts#L108)
+[src/services/auth/authStateMediator.ts:108](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateMediator.ts#L108)

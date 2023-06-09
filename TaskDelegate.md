@@ -76,7 +76,7 @@ exists in order to allow for other types of tasks to be easily implemented.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L26)
+[src/tasks/taskDelegate.ts:26](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L26)
 
 ## Properties
 
@@ -92,7 +92,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -109,7 +109,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -123,7 +123,7 @@ Otherwise `null` will be returned and the task will not be abortable.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L34)
+[src/tasks/taskDelegate.ts:34](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L34)
 
 ___
 
@@ -135,7 +135,7 @@ Gets the status of the task.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L44)
+[src/tasks/taskDelegate.ts:44](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L44)
 
 ___
 
@@ -147,7 +147,7 @@ Gets the result the task settled with.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L47)
+[src/tasks/taskDelegate.ts:47](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L47)
 
 ## Accessors
 
@@ -163,7 +163,7 @@ Gets a promise that resolves with the result of the task, once the task settles.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L39)
+[src/tasks/taskDelegate.ts:39](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L39)
 
 ___
 
@@ -179,7 +179,7 @@ Gets the value part of the result, or `null` if the Task hasn't settled or it fa
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:50](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L50)
+[src/tasks/taskDelegate.ts:50](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L50)
 
 ___
 
@@ -195,7 +195,7 @@ Gets the error part of the result, or `null` if the Task hasn't settled or it co
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:56](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L56)
+[src/tasks/taskDelegate.ts:56](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L56)
 
 ___
 
@@ -211,7 +211,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Idle](../wiki/TaskSt
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:62](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L62)
+[src/tasks/taskDelegate.ts:62](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L62)
 
 ___
 
@@ -227,7 +227,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Running](../wiki/Tas
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:68](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L68)
+[src/tasks/taskDelegate.ts:68](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L68)
 
 ___
 
@@ -243,7 +243,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Completed](../wiki/T
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:74](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L74)
+[src/tasks/taskDelegate.ts:74](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L74)
 
 ___
 
@@ -259,7 +259,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Error](../wiki/TaskS
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:80](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L80)
+[src/tasks/taskDelegate.ts:80](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L80)
 
 ___
 
@@ -275,7 +275,7 @@ Returns `true` if either [isCompleted](../wiki/ITask#iscompleted) or [isError](.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:86](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L86)
+[src/tasks/taskDelegate.ts:86](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L86)
 
 ___
 
@@ -291,7 +291,7 @@ Returns `true` if the Task has settled with an error and the error itself has th
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:92](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L92)
+[src/tasks/taskDelegate.ts:92](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L92)
 
 ## Methods
 
@@ -308,7 +308,7 @@ Returns an error if the task cannot be set to running.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:101](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L101)
+[src/tasks/taskDelegate.ts:101](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L101)
 
 ___
 
@@ -332,7 +332,7 @@ depending on the provided result.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:118](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L118)
+[src/tasks/taskDelegate.ts:118](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L118)
 
 ___
 
@@ -355,7 +355,7 @@ and sets the result based on the provided value.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:136](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L136)
+[src/tasks/taskDelegate.ts:136](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L136)
 
 ___
 
@@ -378,4 +378,4 @@ and sets the result based on the provided error.
 
 #### Defined in
 
-[src/tasks/taskDelegate.ts:146](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskDelegate.ts#L146)
+[src/tasks/taskDelegate.ts:146](https://github.com/sledgejs/proto/blob/master/src/tasks/taskDelegate.ts#L146)

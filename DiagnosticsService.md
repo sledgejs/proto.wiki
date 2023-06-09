@@ -46,7 +46,7 @@ invoked by derived classes.
 
 #### Defined in
 
-[src/services/serviceBase.ts:16](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceBase.ts#L16)
+[src/services/serviceBase.ts:16](https://github.com/sledgejs/proto/blob/master/src/services/serviceBase.ts#L16)
 
 ## Properties
 
@@ -62,7 +62,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -79,7 +79,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -95,4 +95,4 @@ The qualified service name.
 
 #### Defined in
 
-[src/services/diagnostics/diagnosticsService.ts:15](https://github.com/sledgejs/proto/blob/45a90d4/src/services/diagnostics/diagnosticsService.ts#L15)
+[src/services/diagnostics/diagnosticsService.ts:15](https://github.com/sledgejs/proto/blob/master/src/services/diagnostics/diagnosticsService.ts#L15)

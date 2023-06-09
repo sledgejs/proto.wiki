@@ -30,7 +30,7 @@ Gets the current `AuthState` of the mediated environment.
 
 #### Defined in
 
-[src/services/api/apiInteropSchema.ts:15](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiInteropSchema.ts#L15)
+[src/services/api/apiInteropSchema.ts:15](https://github.com/sledgejs/proto/blob/master/src/services/api/apiInteropSchema.ts#L15)
 
 ___
 
@@ -47,7 +47,7 @@ the current environment is not an `Authorized` one.
 
 #### Defined in
 
-[src/services/api/apiInteropSchema.ts:21](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiInteropSchema.ts#L21)
+[src/services/api/apiInteropSchema.ts:21](https://github.com/sledgejs/proto/blob/master/src/services/api/apiInteropSchema.ts#L21)
 
 ___
 
@@ -70,7 +70,7 @@ is pushed to the current mediated environment.
 
 #### Defined in
 
-[src/services/api/apiInteropSchema.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiInteropSchema.ts#L29)
+[src/services/api/apiInteropSchema.ts:29](https://github.com/sledgejs/proto/blob/master/src/services/api/apiInteropSchema.ts#L29)
 
 ___
 
@@ -88,4 +88,4 @@ the `Unauthorized` one, if the reauthorization failed.
 
 #### Defined in
 
-[src/services/api/apiInteropSchema.ts:36](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiInteropSchema.ts#L36)
+[src/services/api/apiInteropSchema.ts:36](https://github.com/sledgejs/proto/blob/master/src/services/api/apiInteropSchema.ts#L36)

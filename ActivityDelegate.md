@@ -80,7 +80,7 @@ responsible for the interaction in the same method from the parent component.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:30](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L30)
+[src/activities/activityDelegate.ts:30](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L30)
 
 ## Properties
 
@@ -94,7 +94,7 @@ Otherwise `null` will be returned and the activity will not be abortable.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L40)
+[src/activities/activityDelegate.ts:40](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L40)
 
 ___
 
@@ -106,7 +106,7 @@ The model which owns this activity.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:50](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L50)
+[src/activities/activityDelegate.ts:50](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L50)
 
 ___
 
@@ -118,7 +118,7 @@ Gets the status of the activity.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:53](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L53)
+[src/activities/activityDelegate.ts:53](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L53)
 
 ___
 
@@ -130,7 +130,7 @@ Gets the result the activity settled with.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:56](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L56)
+[src/activities/activityDelegate.ts:56](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L56)
 
 ___
 
@@ -146,7 +146,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -163,7 +163,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Accessors
 
@@ -179,7 +179,7 @@ Gets a promise that resolves with the result of the activity, once the activity 
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L45)
+[src/activities/activityDelegate.ts:45](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L45)
 
 ___
 
@@ -195,7 +195,7 @@ Gets the value part of the result, or `null` if the activity hasn't settled or i
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:59](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L59)
+[src/activities/activityDelegate.ts:59](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L59)
 
 ___
 
@@ -211,7 +211,7 @@ Gets the error part of the result, or `null` if the activity hasn't settled or i
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:65](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L65)
+[src/activities/activityDelegate.ts:65](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L65)
 
 ___
 
@@ -227,7 +227,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Idle](../wiki/Ac
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:71](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L71)
+[src/activities/activityDelegate.ts:71](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L71)
 
 ___
 
@@ -243,7 +243,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Started](../wiki
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:77](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L77)
+[src/activities/activityDelegate.ts:77](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L77)
 
 ___
 
@@ -259,7 +259,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Completed](../wi
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:83](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L83)
+[src/activities/activityDelegate.ts:83](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L83)
 
 ___
 
@@ -275,7 +275,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Error](../wiki/A
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:89](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L89)
+[src/activities/activityDelegate.ts:89](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L89)
 
 ___
 
@@ -291,7 +291,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Canceled](../wik
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:95](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L95)
+[src/activities/activityDelegate.ts:95](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L95)
 
 ___
 
@@ -307,7 +307,7 @@ Returns `true` if either [isCompleted](../wiki/IActivity#iscompleted) or [isErro
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:101](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L101)
+[src/activities/activityDelegate.ts:101](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L101)
 
 ___
 
@@ -323,7 +323,7 @@ Returns `true` if the activity has settled with an error and the error itself ha
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:107](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L107)
+[src/activities/activityDelegate.ts:107](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L107)
 
 ## Methods
 
@@ -340,7 +340,7 @@ Returns an error if the activity cannot be set to `Started`.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:116](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L116)
+[src/activities/activityDelegate.ts:116](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L116)
 
 ___
 
@@ -364,7 +364,7 @@ depending on the provided result.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:126](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L126)
+[src/activities/activityDelegate.ts:126](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L126)
 
 ___
 
@@ -387,7 +387,7 @@ and sets the result based on the provided value.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:144](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L144)
+[src/activities/activityDelegate.ts:144](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L144)
 
 ___
 
@@ -410,4 +410,4 @@ and sets the result based on the provided error.
 
 #### Defined in
 
-[src/activities/activityDelegate.ts:154](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activityDelegate.ts#L154)
+[src/activities/activityDelegate.ts:154](https://github.com/sledgejs/proto/blob/master/src/activities/activityDelegate.ts#L154)

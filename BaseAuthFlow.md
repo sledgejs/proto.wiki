@@ -67,7 +67,7 @@ and exposes some shortcut getters.
 
 #### Defined in
 
-[src/services/auth/flows/baseAuthFlow.ts:22](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/flows/baseAuthFlow.ts#L22)
+[src/services/auth/flows/baseAuthFlow.ts:22](https://github.com/sledgejs/proto/blob/master/src/services/auth/flows/baseAuthFlow.ts#L22)
 
 ## Properties
 
@@ -83,7 +83,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -100,7 +100,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -116,7 +116,7 @@ The abort signal that was provided when the instance was created.
 
 #### Defined in
 
-[src/services/auth/flows/baseAuthFlow.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/flows/baseAuthFlow.ts#L39)
+[src/services/auth/flows/baseAuthFlow.ts:39](https://github.com/sledgejs/proto/blob/master/src/services/auth/flows/baseAuthFlow.ts#L39)
 
 ___
 
@@ -128,7 +128,7 @@ The backing auth orchestrator for this flow.
 
 #### Defined in
 
-[src/services/auth/flows/baseAuthFlow.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/flows/baseAuthFlow.ts#L44)
+[src/services/auth/flows/baseAuthFlow.ts:44](https://github.com/sledgejs/proto/blob/master/src/services/auth/flows/baseAuthFlow.ts#L44)
 
 ## Accessors
 
@@ -148,7 +148,7 @@ The qualified name of the flow.
 
 #### Defined in
 
-[src/services/auth/flows/baseAuthFlow.ts:37](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/flows/baseAuthFlow.ts#L37)
+[src/services/auth/flows/baseAuthFlow.ts:37](https://github.com/sledgejs/proto/blob/master/src/services/auth/flows/baseAuthFlow.ts#L37)
 
 ___
 
@@ -164,7 +164,7 @@ Returns the flow response from the orchestrator, once the flow completes.
 
 #### Defined in
 
-[src/services/auth/flows/baseAuthFlow.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/flows/baseAuthFlow.ts#L49)
+[src/services/auth/flows/baseAuthFlow.ts:49](https://github.com/sledgejs/proto/blob/master/src/services/auth/flows/baseAuthFlow.ts#L49)
 
 ## Methods
 
@@ -191,4 +191,4 @@ and returns an auth flow response once it completes.
 
 #### Defined in
 
-[src/services/auth/flows/baseAuthFlow.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/flows/baseAuthFlow.ts#L54)
+[src/services/auth/flows/baseAuthFlow.ts:54](https://github.com/sledgejs/proto/blob/master/src/services/auth/flows/baseAuthFlow.ts#L54)

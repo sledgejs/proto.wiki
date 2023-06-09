@@ -46,7 +46,7 @@ Creates a new instance of [NetworkService](../wiki/NetworkService).
 
 #### Defined in
 
-[src/services/network/networkService.ts:15](https://github.com/sledgejs/proto/blob/45a90d4/src/services/network/networkService.ts#L15)
+[src/services/network/networkService.ts:15](https://github.com/sledgejs/proto/blob/master/src/services/network/networkService.ts#L15)
 
 ## Properties
 
@@ -62,7 +62,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -79,7 +79,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -95,7 +95,7 @@ The qualified service name.
 
 #### Defined in
 
-[src/services/network/networkService.ts:23](https://github.com/sledgejs/proto/blob/45a90d4/src/services/network/networkService.ts#L23)
+[src/services/network/networkService.ts:23](https://github.com/sledgejs/proto/blob/master/src/services/network/networkService.ts#L23)
 
 ___
 
@@ -107,7 +107,7 @@ The current network status of the web page.
 
 #### Defined in
 
-[src/services/network/networkService.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/network/networkService.ts#L28)
+[src/services/network/networkService.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/network/networkService.ts#L28)
 
 ## Methods
 
@@ -124,7 +124,7 @@ for changes in the network status.
 
 #### Defined in
 
-[src/services/network/networkService.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/services/network/networkService.ts#L34)
+[src/services/network/networkService.ts:34](https://github.com/sledgejs/proto/blob/master/src/services/network/networkService.ts#L34)
 
 ___
 
@@ -140,4 +140,4 @@ Cleans up all resources used by this service.
 
 #### Defined in
 
-[src/services/network/networkService.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/services/network/networkService.ts#L45)
+[src/services/network/networkService.ts:45](https://github.com/sledgejs/proto/blob/master/src/services/network/networkService.ts#L45)

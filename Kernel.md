@@ -67,7 +67,7 @@ The Kernel serves the following purposes:
 
 #### Defined in
 
-[src/kernel/kernel.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L45)
+[src/kernel/kernel.ts:45](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L45)
 
 ## Properties
 
@@ -80,7 +80,7 @@ Mostly used for debugging and diagnostics.
 
 #### Defined in
 
-[src/kernel/kernel.ts:65](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L65)
+[src/kernel/kernel.ts:65](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L65)
 
 ___
 
@@ -100,7 +100,7 @@ Self reference such that the Kernel can also implement the Node interface.
 
 #### Defined in
 
-[src/kernel/kernel.ts:70](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L70)
+[src/kernel/kernel.ts:70](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L70)
 
 ___
 
@@ -112,7 +112,7 @@ Reference to the global configuration object of the application.
 
 #### Defined in
 
-[src/kernel/kernel.ts:75](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L75)
+[src/kernel/kernel.ts:75](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L75)
 
 ___
 
@@ -124,7 +124,7 @@ Reference to the current [ServiceLoader](../wiki/ServiceLoader) instance.
 
 #### Defined in
 
-[src/kernel/kernel.ts:80](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L80)
+[src/kernel/kernel.ts:80](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L80)
 
 ___
 
@@ -137,7 +137,7 @@ This service is loaded statically.
 
 #### Defined in
 
-[src/kernel/kernel.ts:86](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L86)
+[src/kernel/kernel.ts:86](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L86)
 
 ___
 
@@ -150,7 +150,7 @@ This service is loaded statically.
 
 #### Defined in
 
-[src/kernel/kernel.ts:92](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L92)
+[src/kernel/kernel.ts:92](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L92)
 
 ___
 
@@ -163,7 +163,7 @@ This service is loaded statically.
 
 #### Defined in
 
-[src/kernel/kernel.ts:98](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L98)
+[src/kernel/kernel.ts:98](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L98)
 
 ___
 
@@ -176,7 +176,7 @@ This service is loaded statically.
 
 #### Defined in
 
-[src/kernel/kernel.ts:104](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L104)
+[src/kernel/kernel.ts:104](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L104)
 
 ___
 
@@ -189,7 +189,7 @@ This service is loaded statically.
 
 #### Defined in
 
-[src/kernel/kernel.ts:110](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L110)
+[src/kernel/kernel.ts:110](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L110)
 
 ___
 
@@ -202,7 +202,7 @@ This service is loaded statically.
 
 #### Defined in
 
-[src/kernel/kernel.ts:116](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L116)
+[src/kernel/kernel.ts:116](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L116)
 
 ___
 
@@ -215,7 +215,7 @@ This service is loaded statically.
 
 #### Defined in
 
-[src/kernel/kernel.ts:122](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L122)
+[src/kernel/kernel.ts:122](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L122)
 
 ___
 
@@ -236,7 +236,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Accessors
 
@@ -254,7 +254,7 @@ has not been loaded yet.
 
 #### Defined in
 
-[src/kernel/kernel.ts:129](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L129)
+[src/kernel/kernel.ts:129](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L129)
 
 ## Methods
 
@@ -282,7 +282,7 @@ Shortcut for ServiceLoader.name.
 
 #### Defined in
 
-[src/kernel/kernel.ts:136](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L136)
+[src/kernel/kernel.ts:136](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L136)
 
 ___
 
@@ -310,7 +310,7 @@ Shortcut for ServiceLoader.name.
 
 #### Defined in
 
-[src/kernel/kernel.ts:143](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L143)
+[src/kernel/kernel.ts:143](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L143)
 
 ___
 
@@ -327,4 +327,4 @@ Should not be used in actual applications but might be useful for testing.
 
 #### Defined in
 
-[src/kernel/kernel.ts:151](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/kernel.ts#L151)
+[src/kernel/kernel.ts:151](https://github.com/sledgejs/proto/blob/master/src/kernel/kernel.ts#L151)

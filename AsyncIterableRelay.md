@@ -44,7 +44,7 @@ Exposes an `AsyncIterable` object and also methods to control it programatically
 
 #### Defined in
 
-[src/core/async/asyncIterableRelay.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/asyncIterableRelay.ts#L34)
+[src/core/async/asyncIterableRelay.ts:34](https://github.com/sledgejs/proto/blob/master/src/core/async/asyncIterableRelay.ts#L34)
 
 ## Properties
 
@@ -56,7 +56,7 @@ The time in milliseconds after which the iterable will return a Timeout error.
 
 #### Defined in
 
-[src/core/async/asyncIterableRelay.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/asyncIterableRelay.ts#L49)
+[src/core/async/asyncIterableRelay.ts:49](https://github.com/sledgejs/proto/blob/master/src/core/async/asyncIterableRelay.ts#L49)
 
 ___
 
@@ -68,7 +68,7 @@ The iterable which is being controlled.
 
 #### Defined in
 
-[src/core/async/asyncIterableRelay.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/asyncIterableRelay.ts#L54)
+[src/core/async/asyncIterableRelay.ts:54](https://github.com/sledgejs/proto/blob/master/src/core/async/asyncIterableRelay.ts#L54)
 
 ## Methods
 
@@ -90,7 +90,7 @@ Instructs the iterable to yield a new value.
 
 #### Defined in
 
-[src/core/async/asyncIterableRelay.ts:61](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/asyncIterableRelay.ts#L61)
+[src/core/async/asyncIterableRelay.ts:61](https://github.com/sledgejs/proto/blob/master/src/core/async/asyncIterableRelay.ts#L61)
 
 ___
 
@@ -112,4 +112,4 @@ Instructs the iterable to complete.
 
 #### Defined in
 
-[src/core/async/asyncIterableRelay.ts:71](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/asyncIterableRelay.ts#L71)
+[src/core/async/asyncIterableRelay.ts:71](https://github.com/sledgejs/proto/blob/master/src/core/async/asyncIterableRelay.ts#L71)

@@ -22,7 +22,7 @@ Controls the styling, scope and duration of the notification.
 
 #### Defined in
 
-[src/services/notification/notificationSchema.ts:6](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationSchema.ts#L6)
+[src/services/notification/notificationSchema.ts:6](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationSchema.ts#L6)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[src/services/notification/notificationSchema.ts:7](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationSchema.ts#L7)
+[src/services/notification/notificationSchema.ts:7](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationSchema.ts#L7)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[src/services/notification/notificationSchema.ts:8](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationSchema.ts#L8)
+[src/services/notification/notificationSchema.ts:8](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationSchema.ts#L8)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[src/services/notification/notificationSchema.ts:9](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationSchema.ts#L9)
+[src/services/notification/notificationSchema.ts:9](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationSchema.ts#L9)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[src/services/notification/notificationSchema.ts:10](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationSchema.ts#L10)
+[src/services/notification/notificationSchema.ts:10](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationSchema.ts#L10)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[src/services/notification/notificationSchema.ts:11](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationSchema.ts#L11)
+[src/services/notification/notificationSchema.ts:11](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationSchema.ts#L11)

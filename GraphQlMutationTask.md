@@ -80,7 +80,7 @@ Task-based implementation of a GraphQL mutation.
 
 #### Defined in
 
-[src/services/api/graphQlMutationTask.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlMutationTask.ts#L29)
+[src/services/api/graphQlMutationTask.ts:29](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlMutationTask.ts#L29)
 
 ## Properties
 
@@ -96,7 +96,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -113,7 +113,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -129,7 +129,7 @@ Delegate which manages all the logic for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L35)
+[src/tasks/baseTask.ts:35](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L35)
 
 ___
 
@@ -145,7 +145,7 @@ Gets a locally unique identifier for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:38](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L38)
+[src/tasks/baseTask.ts:38](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L38)
 
 ___
 
@@ -161,7 +161,7 @@ Gets the user-defined label for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L41)
+[src/tasks/baseTask.ts:41](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L41)
 
 ## Accessors
 
@@ -177,7 +177,7 @@ Returns the mutation document of this request.
 
 #### Defined in
 
-[src/services/api/graphQlMutationTask.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlMutationTask.ts#L45)
+[src/services/api/graphQlMutationTask.ts:45](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlMutationTask.ts#L45)
 
 ___
 
@@ -193,7 +193,7 @@ Returns the mutation variables of this request.
 
 #### Defined in
 
-[src/services/api/graphQlMutationTask.ts:52](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlMutationTask.ts#L52)
+[src/services/api/graphQlMutationTask.ts:52](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlMutationTask.ts#L52)
 
 ___
 
@@ -209,7 +209,7 @@ Returns the operation name of this request.
 
 #### Defined in
 
-[src/services/api/graphQlMutationTask.ts:59](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlMutationTask.ts#L59)
+[src/services/api/graphQlMutationTask.ts:59](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlMutationTask.ts#L59)
 
 ___
 
@@ -231,7 +231,7 @@ BaseTask.abortSignal
 
 #### Defined in
 
-[src/tasks/baseTask.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L44)
+[src/tasks/baseTask.ts:44](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L44)
 
 ___
 
@@ -251,7 +251,7 @@ BaseTask.promise
 
 #### Defined in
 
-[src/tasks/baseTask.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L49)
+[src/tasks/baseTask.ts:49](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L49)
 
 ___
 
@@ -271,7 +271,7 @@ BaseTask.status
 
 #### Defined in
 
-[src/tasks/baseTask.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L54)
+[src/tasks/baseTask.ts:54](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L54)
 
 ___
 
@@ -291,7 +291,7 @@ BaseTask.result
 
 #### Defined in
 
-[src/tasks/baseTask.ts:60](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L60)
+[src/tasks/baseTask.ts:60](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L60)
 
 ___
 
@@ -311,7 +311,7 @@ BaseTask.value
 
 #### Defined in
 
-[src/tasks/baseTask.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L66)
+[src/tasks/baseTask.ts:66](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L66)
 
 ___
 
@@ -331,7 +331,7 @@ BaseTask.error
 
 #### Defined in
 
-[src/tasks/baseTask.ts:72](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L72)
+[src/tasks/baseTask.ts:72](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L72)
 
 ___
 
@@ -351,7 +351,7 @@ BaseTask.isIdle
 
 #### Defined in
 
-[src/tasks/baseTask.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L78)
+[src/tasks/baseTask.ts:78](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L78)
 
 ___
 
@@ -371,7 +371,7 @@ BaseTask.isRunning
 
 #### Defined in
 
-[src/tasks/baseTask.ts:84](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L84)
+[src/tasks/baseTask.ts:84](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L84)
 
 ___
 
@@ -391,7 +391,7 @@ BaseTask.isCompleted
 
 #### Defined in
 
-[src/tasks/baseTask.ts:90](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L90)
+[src/tasks/baseTask.ts:90](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L90)
 
 ___
 
@@ -411,7 +411,7 @@ BaseTask.isError
 
 #### Defined in
 
-[src/tasks/baseTask.ts:96](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L96)
+[src/tasks/baseTask.ts:96](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L96)
 
 ___
 
@@ -431,7 +431,7 @@ BaseTask.isSettled
 
 #### Defined in
 
-[src/tasks/baseTask.ts:102](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L102)
+[src/tasks/baseTask.ts:102](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L102)
 
 ___
 
@@ -451,7 +451,7 @@ BaseTask.isAborted
 
 #### Defined in
 
-[src/tasks/baseTask.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L108)
+[src/tasks/baseTask.ts:108](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L108)
 
 ## Methods
 
@@ -471,7 +471,7 @@ Implementation of [executor](../wiki/BaseTask#executor) which runs the actual re
 
 #### Defined in
 
-[src/services/api/graphQlMutationTask.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlMutationTask.ts#L66)
+[src/services/api/graphQlMutationTask.ts:66](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlMutationTask.ts#L66)
 
 ___
 
@@ -493,7 +493,7 @@ A Promise that gets resolved with the task result once the task settles.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:114](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L114)
+[src/tasks/baseTask.ts:114](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L114)
 
 ___
 
@@ -517,7 +517,7 @@ ___
 
 #### Defined in
 
-[src/tasks/baseTask.ts:132](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L132)
+[src/tasks/baseTask.ts:132](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L132)
 
 ___
 
@@ -541,4 +541,4 @@ ___
 
 #### Defined in
 
-[src/tasks/baseTask.ts:136](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L136)
+[src/tasks/baseTask.ts:136](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L136)

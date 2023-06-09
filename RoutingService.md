@@ -58,7 +58,7 @@ Creates a new instance of [RoutingService](../wiki/RoutingService).
 
 #### Defined in
 
-[src/services/routing/routingService.ts:27](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L27)
+[src/services/routing/routingService.ts:27](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L27)
 
 ## Properties
 
@@ -74,7 +74,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -91,7 +91,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -107,7 +107,7 @@ The qualified service name.
 
 #### Defined in
 
-[src/services/routing/routingService.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L35)
+[src/services/routing/routingService.ts:35](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L35)
 
 ___
 
@@ -119,7 +119,7 @@ Reference to the [StorageManager](../wiki/StorageManager) set on the current ins
 
 #### Defined in
 
-[src/services/routing/routingService.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L40)
+[src/services/routing/routingService.ts:40](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L40)
 
 ___
 
@@ -131,7 +131,7 @@ Reference to the [HistoryManager](../wiki/HistoryManager) set on the current ins
 
 #### Defined in
 
-[src/services/routing/routingService.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L45)
+[src/services/routing/routingService.ts:45](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L45)
 
 ## Accessors
 
@@ -148,7 +148,7 @@ Returns the last [RouteContext](../wiki/Exports#routecontext) in the history whi
 
 #### Defined in
 
-[src/services/routing/routingService.ts:51](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L51)
+[src/services/routing/routingService.ts:51](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L51)
 
 ___
 
@@ -165,7 +165,7 @@ Returns the last [RouteContext](../wiki/Exports#routecontext) in the history whi
 
 #### Defined in
 
-[src/services/routing/routingService.ts:59](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L59)
+[src/services/routing/routingService.ts:59](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L59)
 
 ___
 
@@ -182,7 +182,7 @@ Returns the last [RouteContext](../wiki/Exports#routecontext) in the history whi
 
 #### Defined in
 
-[src/services/routing/routingService.ts:67](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L67)
+[src/services/routing/routingService.ts:67](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L67)
 
 ___
 
@@ -199,7 +199,7 @@ Returns the last [RouteContext](../wiki/Exports#routecontext) in the history whi
 
 #### Defined in
 
-[src/services/routing/routingService.ts:75](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L75)
+[src/services/routing/routingService.ts:75](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L75)
 
 ___
 
@@ -216,7 +216,7 @@ Returns the last [RouteContext](../wiki/Exports#routecontext) in the history whi
 
 #### Defined in
 
-[src/services/routing/routingService.ts:83](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L83)
+[src/services/routing/routingService.ts:83](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L83)
 
 ## Methods
 
@@ -243,7 +243,7 @@ Registers a new visit to the history.
 
 #### Defined in
 
-[src/services/routing/routingService.ts:97](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L97)
+[src/services/routing/routingService.ts:97](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L97)
 
 ___
 
@@ -266,7 +266,7 @@ or `null` if the response does not require a redirect.
 
 #### Defined in
 
-[src/services/routing/routingService.ts:107](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L107)
+[src/services/routing/routingService.ts:107](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L107)
 
 ___
 
@@ -289,7 +289,7 @@ resulting route if the response requires a redirect.
 
 #### Defined in
 
-[src/services/routing/routingService.ts:146](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L146)
+[src/services/routing/routingService.ts:146](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L146)
 
 ___
 
@@ -312,7 +312,7 @@ Navigates to a new route programatically.
 
 #### Defined in
 
-[src/services/routing/routingService.ts:157](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L157)
+[src/services/routing/routingService.ts:157](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L157)
 
 ___
 
@@ -332,4 +332,4 @@ Clears the storage associated with routing.
 
 #### Defined in
 
-[src/services/routing/routingService.ts:165](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/routingService.ts#L165)
+[src/services/routing/routingService.ts:165](https://github.com/sledgejs/proto/blob/master/src/services/routing/routingService.ts#L165)

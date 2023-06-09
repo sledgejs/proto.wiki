@@ -52,7 +52,7 @@ The complete list of error codes that are available across the application.
 
 #### Defined in
 
-[src/errors/errorCode.ts:6](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L6)
+[src/errors/errorCode.ts:6](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L6)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:7](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L7)
+[src/errors/errorCode.ts:7](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L7)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:8](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L8)
+[src/errors/errorCode.ts:8](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L8)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:9](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L9)
+[src/errors/errorCode.ts:9](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L9)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:10](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L10)
+[src/errors/errorCode.ts:10](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L10)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:11](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L11)
+[src/errors/errorCode.ts:11](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L11)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:12](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L12)
+[src/errors/errorCode.ts:12](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L12)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:13](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L13)
+[src/errors/errorCode.ts:13](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L13)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:14](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L14)
+[src/errors/errorCode.ts:14](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L14)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:15](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L15)
+[src/errors/errorCode.ts:15](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L15)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:16](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L16)
+[src/errors/errorCode.ts:16](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L16)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:17](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L17)
+[src/errors/errorCode.ts:17](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L17)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:18](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L18)
+[src/errors/errorCode.ts:18](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L18)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L19)
+[src/errors/errorCode.ts:19](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L19)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L20)
+[src/errors/errorCode.ts:20](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L20)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:21](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L21)
+[src/errors/errorCode.ts:21](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L21)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:22](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L22)
+[src/errors/errorCode.ts:22](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L22)
 
 ___
 
@@ -222,7 +222,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:23](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L23)
+[src/errors/errorCode.ts:23](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L23)
 
 ___
 
@@ -232,7 +232,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:24](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L24)
+[src/errors/errorCode.ts:24](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L24)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L25)
+[src/errors/errorCode.ts:25](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L25)
 
 ___
 
@@ -252,7 +252,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L26)
+[src/errors/errorCode.ts:26](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L26)
 
 ___
 
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:27](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L27)
+[src/errors/errorCode.ts:27](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L27)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L28)
+[src/errors/errorCode.ts:28](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L28)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L29)
+[src/errors/errorCode.ts:29](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L29)
 
 ___
 
@@ -292,7 +292,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:30](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L30)
+[src/errors/errorCode.ts:30](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L30)
 
 ___
 
@@ -302,7 +302,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:31](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L31)
+[src/errors/errorCode.ts:31](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L31)
 
 ___
 
@@ -312,7 +312,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:32](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L32)
+[src/errors/errorCode.ts:32](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L32)
 
 ___
 
@@ -322,7 +322,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:33](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L33)
+[src/errors/errorCode.ts:33](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L33)
 
 ___
 
@@ -332,7 +332,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L34)
+[src/errors/errorCode.ts:34](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L34)
 
 ___
 
@@ -342,7 +342,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L35)
+[src/errors/errorCode.ts:35](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L35)
 
 ___
 
@@ -352,7 +352,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:36](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L36)
+[src/errors/errorCode.ts:36](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L36)
 
 ___
 
@@ -362,7 +362,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:37](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L37)
+[src/errors/errorCode.ts:37](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L37)
 
 ___
 
@@ -372,7 +372,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:38](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L38)
+[src/errors/errorCode.ts:38](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L38)
 
 ___
 
@@ -382,7 +382,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L39)
+[src/errors/errorCode.ts:39](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L39)
 
 ___
 
@@ -392,7 +392,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L40)
+[src/errors/errorCode.ts:40](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L40)
 
 ___
 
@@ -402,7 +402,7 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L41)
+[src/errors/errorCode.ts:41](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L41)
 
 ___
 
@@ -412,4 +412,4 @@ ___
 
 #### Defined in
 
-[src/errors/errorCode.ts:42](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorCode.ts#L42)
+[src/errors/errorCode.ts:42](https://github.com/sledgejs/proto/blob/master/src/errors/errorCode.ts#L42)

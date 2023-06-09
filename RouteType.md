@@ -24,7 +24,7 @@ These pages will be bypassed if the user is already authorized.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:14](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L14)
+[src/routes/routeSchema.ts:14](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L14)
 
 ___
 
@@ -36,7 +36,7 @@ Indicates that the route should be displayed as is, without any authorization.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L19)
+[src/routes/routeSchema.ts:19](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L19)
 
 ___
 
@@ -50,7 +50,7 @@ authentication page.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L26)
+[src/routes/routeSchema.ts:26](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L26)
 
 ___
 
@@ -64,4 +64,4 @@ if the user is not authenticated.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:33](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L33)
+[src/routes/routeSchema.ts:33](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L33)

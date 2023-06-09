@@ -31,7 +31,7 @@ The abort signal that was provided when the instance was created.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:14](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L14)
+[src/services/auth/authSchema.ts:14](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L14)
 
 ___
 
@@ -43,7 +43,7 @@ The qualified name of the flow.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L19)
+[src/services/auth/authSchema.ts:19](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L19)
 
 ## Methods
 
@@ -66,4 +66,4 @@ and returns an auth flow response once it completes.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L25)
+[src/services/auth/authSchema.ts:25](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L25)

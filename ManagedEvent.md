@@ -45,7 +45,7 @@ Represents a custom event in the context of the application.
 
 #### Defined in
 
-[src/core/events/managedEvent.ts:21](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/managedEvent.ts#L21)
+[src/core/events/managedEvent.ts:21](https://github.com/sledgejs/proto/blob/master/src/core/events/managedEvent.ts#L21)
 
 ## Properties
 
@@ -55,7 +55,7 @@ Represents a custom event in the context of the application.
 
 #### Defined in
 
-[src/core/events/managedEvent.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/managedEvent.ts#L28)
+[src/core/events/managedEvent.ts:28](https://github.com/sledgejs/proto/blob/master/src/core/events/managedEvent.ts#L28)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[src/core/events/managedEvent.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/managedEvent.ts#L29)
+[src/core/events/managedEvent.ts:29](https://github.com/sledgejs/proto/blob/master/src/core/events/managedEvent.ts#L29)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[src/core/events/managedEvent.ts:30](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/managedEvent.ts#L30)
+[src/core/events/managedEvent.ts:30](https://github.com/sledgejs/proto/blob/master/src/core/events/managedEvent.ts#L30)
 
 ___
 
@@ -85,4 +85,4 @@ ___
 
 #### Defined in
 
-[src/core/events/managedEvent.ts:31](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/managedEvent.ts#L31)
+[src/core/events/managedEvent.ts:31](https://github.com/sledgejs/proto/blob/master/src/core/events/managedEvent.ts#L31)

@@ -79,7 +79,7 @@ Enables composition of authentication flows from discrete steps.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L34)
+[src/services/auth/authOrchestrator.ts:34](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L34)
 
 ## Properties
 
@@ -95,7 +95,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -112,7 +112,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -124,7 +124,7 @@ The abort signal that was provided when the instance was created.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L47)
+[src/services/auth/authOrchestrator.ts:47](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L47)
 
 ___
 
@@ -136,7 +136,7 @@ The local auth permit if it was successfully set from a step.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:52](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L52)
+[src/services/auth/authOrchestrator.ts:52](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L52)
 
 ___
 
@@ -148,7 +148,7 @@ The local user identity if it was successfully set from a step.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:57](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L57)
+[src/services/auth/authOrchestrator.ts:57](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L57)
 
 ___
 
@@ -160,7 +160,7 @@ The local auth context if it was successfully set from a step.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:62](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L62)
+[src/services/auth/authOrchestrator.ts:62](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L62)
 
 ___
 
@@ -172,7 +172,7 @@ The local error if the last step failed.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:67](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L67)
+[src/services/auth/authOrchestrator.ts:67](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L67)
 
 ___
 
@@ -184,7 +184,7 @@ The local auth flow response if the flow completed successfully with a response.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:72](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L72)
+[src/services/auth/authOrchestrator.ts:72](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L72)
 
 ___
 
@@ -196,7 +196,7 @@ Reference to the flow which owns this instance of the orchestrator.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:90](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L90)
+[src/services/auth/authOrchestrator.ts:90](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L90)
 
 ## Accessors
 
@@ -212,7 +212,7 @@ Returns a Promise that will resolve once the flow completes.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:79](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L79)
+[src/services/auth/authOrchestrator.ts:79](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L79)
 
 ## Methods
 
@@ -235,7 +235,7 @@ the reference to the flow on this instance.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:96](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L96)
+[src/services/auth/authOrchestrator.ts:96](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L96)
 
 ___
 
@@ -251,7 +251,7 @@ Returns the context which is currently set on the [AuthStateManager](../wiki/Aut
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L108)
+[src/services/auth/authOrchestrator.ts:108](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L108)
 
 ___
 
@@ -267,7 +267,7 @@ Returns `true` if the context set on the [AuthStateManager](../wiki/AuthStateMan
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:115](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L115)
+[src/services/auth/authOrchestrator.ts:115](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L115)
 
 ___
 
@@ -289,7 +289,7 @@ since there is no backing auth provider.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:127](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L127)
+[src/services/auth/authOrchestrator.ts:127](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L127)
 
 ___
 
@@ -306,7 +306,7 @@ returns and sets the new UserIdentity on the current orchestrator instance.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:182](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L182)
+[src/services/auth/authOrchestrator.ts:182](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L182)
 
 ___
 
@@ -324,7 +324,7 @@ Emits an error if either requirement (permit or identity) is missing.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:221](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L221)
+[src/services/auth/authOrchestrator.ts:221](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L221)
 
 ___
 
@@ -340,7 +340,7 @@ Creates an anonymous context and sets it on this orchestrator.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:248](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L248)
+[src/services/auth/authOrchestrator.ts:248](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L248)
 
 ___
 
@@ -367,7 +367,7 @@ since there is no backing auth provider.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:274](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L274)
+[src/services/auth/authOrchestrator.ts:274](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L274)
 
 ___
 
@@ -388,7 +388,7 @@ since there is no backing auth provider.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:307](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L307)
+[src/services/auth/authOrchestrator.ts:307](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L307)
 
 ___
 
@@ -405,7 +405,7 @@ The context must exist and must be valid, otherwise an error is emitted.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:323](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L323)
+[src/services/auth/authOrchestrator.ts:323](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L323)
 
 ___
 
@@ -421,7 +421,7 @@ Pushes a new authorizing state on the state manager.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:346](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L346)
+[src/services/auth/authOrchestrator.ts:346](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L346)
 
 ___
 
@@ -437,7 +437,7 @@ Pushes a new unauthorized state on the state manager.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:359](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L359)
+[src/services/auth/authOrchestrator.ts:359](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L359)
 
 ___
 
@@ -454,7 +454,7 @@ a new unauthorized state and clearing all data on the orchestrator.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:373](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L373)
+[src/services/auth/authOrchestrator.ts:373](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L373)
 
 ___
 
@@ -471,7 +471,7 @@ If no permit exists, an Error is returned.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:389](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L389)
+[src/services/auth/authOrchestrator.ts:389](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L389)
 
 ___
 
@@ -494,7 +494,7 @@ using the provided error.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:403](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L403)
+[src/services/auth/authOrchestrator.ts:403](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L403)
 
 ___
 
@@ -511,7 +511,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:445](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L445)
+[src/services/auth/authOrchestrator.ts:445](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L445)
 
 ___
 
@@ -528,7 +528,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:454](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L454)
+[src/services/auth/authOrchestrator.ts:454](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L454)
 
 ___
 
@@ -545,7 +545,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:463](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L463)
+[src/services/auth/authOrchestrator.ts:463](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L463)
 
 ___
 
@@ -568,7 +568,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:472](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L472)
+[src/services/auth/authOrchestrator.ts:472](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L472)
 
 ___
 
@@ -585,7 +585,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:481](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L481)
+[src/services/auth/authOrchestrator.ts:481](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L481)
 
 ___
 
@@ -608,7 +608,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:490](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L490)
+[src/services/auth/authOrchestrator.ts:490](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L490)
 
 ___
 
@@ -631,7 +631,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:499](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L499)
+[src/services/auth/authOrchestrator.ts:499](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L499)
 
 ___
 
@@ -654,7 +654,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:508](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L508)
+[src/services/auth/authOrchestrator.ts:508](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L508)
 
 ___
 
@@ -677,7 +677,7 @@ Sets the final response of the orchestrator as a response of the
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:517](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L517)
+[src/services/auth/authOrchestrator.ts:517](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L517)
 
 ___
 
@@ -700,7 +700,7 @@ Executes the provided actions serially, but the last action must return an AuthF
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:525](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L525)
+[src/services/auth/authOrchestrator.ts:525](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L525)
 
 ___
 
@@ -723,7 +723,7 @@ authenticates the user with credentials.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:552](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L552)
+[src/services/auth/authOrchestrator.ts:552](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L552)
 
 ___
 
@@ -740,4 +740,4 @@ authenticates the user from an existing session.
 
 #### Defined in
 
-[src/services/auth/authOrchestrator.ts:568](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authOrchestrator.ts#L568)
+[src/services/auth/authOrchestrator.ts:568](https://github.com/sledgejs/proto/blob/master/src/services/auth/authOrchestrator.ts#L568)

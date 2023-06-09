@@ -54,7 +54,7 @@ Exposes a `Promise` object and also methods to control it programatically.
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:24](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L24)
+[src/core/async/promiseRelay.ts:24](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L24)
 
 ## Properties
 
@@ -66,7 +66,7 @@ Returns the Promise that is being controlled.
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L45)
+[src/core/async/promiseRelay.ts:45](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L45)
 
 ___
 
@@ -78,7 +78,7 @@ Returns true if the Promise has been resolved.
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:53](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L53)
+[src/core/async/promiseRelay.ts:53](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L53)
 
 ___
 
@@ -90,7 +90,7 @@ Returns true if the Promise has been rejected.
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:58](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L58)
+[src/core/async/promiseRelay.ts:58](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L58)
 
 ___
 
@@ -102,7 +102,7 @@ Returns the value of the `timeout` property as it has been specified in the cons
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:70](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L70)
+[src/core/async/promiseRelay.ts:70](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L70)
 
 ___
 
@@ -114,7 +114,7 @@ Returns the value of the `autoStart` property as it has been specified in the co
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:75](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L75)
+[src/core/async/promiseRelay.ts:75](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L75)
 
 ## Accessors
 
@@ -130,7 +130,7 @@ Returns true if the Promise has been either resolved or rejected.
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:63](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L63)
+[src/core/async/promiseRelay.ts:63](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L63)
 
 ## Methods
 
@@ -146,7 +146,7 @@ Starts the timeout clock, if a PromiseRelayProps.timeout | timeout has been prov
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:82](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L82)
+[src/core/async/promiseRelay.ts:82](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L82)
 
 ___
 
@@ -168,7 +168,7 @@ Resolves the Promise using the provided value.
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:93](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L93)
+[src/core/async/promiseRelay.ts:93](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L93)
 
 ___
 
@@ -190,4 +190,4 @@ Rejects the Promise using the provided error.
 
 #### Defined in
 
-[src/core/async/promiseRelay.ts:107](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/promiseRelay.ts#L107)
+[src/core/async/promiseRelay.ts:107](https://github.com/sledgejs/proto/blob/master/src/core/async/promiseRelay.ts#L107)

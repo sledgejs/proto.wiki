@@ -53,7 +53,7 @@ Abstracts away part of the load and abort logic which most pages have.
 
 #### Defined in
 
-[src/pages/basePageState.ts:14](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L14)
+[src/pages/basePageState.ts:14](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L14)
 
 ## Properties
 
@@ -69,7 +69,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -86,7 +86,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/pages/basePageState.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L44)
+[src/pages/basePageState.ts:44](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L44)
 
 ## Accessors
 
@@ -112,7 +112,7 @@ Gets or sets the load task for this current instance.
 
 #### Defined in
 
-[src/pages/basePageState.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L25)
+[src/pages/basePageState.ts:25](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L25)
 
 • `Abstract` `set` **loadTask**(`value`): `void`
 
@@ -128,7 +128,7 @@ Gets or sets the load task for this current instance.
 
 #### Defined in
 
-[src/pages/basePageState.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L26)
+[src/pages/basePageState.ts:26](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L26)
 
 ___
 
@@ -144,7 +144,7 @@ Returns `true` if the load task is running.
 
 #### Defined in
 
-[src/pages/basePageState.ts:31](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L31)
+[src/pages/basePageState.ts:31](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L31)
 
 ___
 
@@ -160,7 +160,7 @@ Returns the error which occured on the load task if the task failed.
 
 #### Defined in
 
-[src/pages/basePageState.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L39)
+[src/pages/basePageState.ts:39](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L39)
 
 ___
 
@@ -177,7 +177,7 @@ Should be passed down to all inner async operations.
 
 #### Defined in
 
-[src/pages/basePageState.ts:50](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L50)
+[src/pages/basePageState.ts:50](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L50)
 
 ## Methods
 
@@ -193,7 +193,7 @@ Handler for when the React component is attached to the state.
 
 #### Defined in
 
-[src/pages/basePageState.ts:57](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L57)
+[src/pages/basePageState.ts:57](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L57)
 
 ___
 
@@ -209,7 +209,7 @@ Core logic to be invoked for custom `attached` implementations.
 
 #### Defined in
 
-[src/pages/basePageState.ts:62](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L62)
+[src/pages/basePageState.ts:62](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L62)
 
 ___
 
@@ -225,7 +225,7 @@ Handler for when the React component is detached from the state.
 
 #### Defined in
 
-[src/pages/basePageState.ts:69](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L69)
+[src/pages/basePageState.ts:69](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L69)
 
 ___
 
@@ -241,4 +241,4 @@ Core logic to be invoked for custom `detached` implementations.
 
 #### Defined in
 
-[src/pages/basePageState.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/pages/basePageState.ts#L78)
+[src/pages/basePageState.ts:78](https://github.com/sledgejs/proto/blob/master/src/pages/basePageState.ts#L78)

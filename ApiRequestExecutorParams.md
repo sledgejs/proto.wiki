@@ -21,7 +21,7 @@ If no abort signal is provided then the operation cannot be aborted.
 
 #### Defined in
 
-[src/core/types.ts:99](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L99)
+[src/core/types.ts:99](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L99)
 
 ___
 
@@ -34,4 +34,4 @@ or `null` if the current context is an `Anonymous` one.
 
 #### Defined in
 
-[src/services/api/apiInteropSchema.ts:58](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiInteropSchema.ts#L58)
+[src/services/api/apiInteropSchema.ts:58](https://github.com/sledgejs/proto/blob/master/src/services/api/apiInteropSchema.ts#L58)

@@ -46,7 +46,7 @@ Creates a new instance of [StorageManager](../wiki/StorageManager).
 
 #### Defined in
 
-[src/services/routing/storageManager.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/storageManager.ts#L20)
+[src/services/routing/storageManager.ts:20](https://github.com/sledgejs/proto/blob/master/src/services/routing/storageManager.ts#L20)
 
 ## Properties
 
@@ -62,7 +62,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -79,7 +79,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -91,7 +91,7 @@ Stores the last private path that was visited by the user.
 
 #### Defined in
 
-[src/services/routing/storageManager.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/storageManager.ts#L28)
+[src/services/routing/storageManager.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/routing/storageManager.ts#L28)
 
 ## Methods
 
@@ -113,7 +113,7 @@ Sets the last private path that was visited by the user.
 
 #### Defined in
 
-[src/services/routing/storageManager.ts:33](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/storageManager.ts#L33)
+[src/services/routing/storageManager.ts:33](https://github.com/sledgejs/proto/blob/master/src/services/routing/storageManager.ts#L33)
 
 ___
 
@@ -135,7 +135,7 @@ Clears the last private path that was visited by the user.
 
 #### Defined in
 
-[src/services/routing/storageManager.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/storageManager.ts#L41)
+[src/services/routing/storageManager.ts:41](https://github.com/sledgejs/proto/blob/master/src/services/routing/storageManager.ts#L41)
 
 ___
 
@@ -151,4 +151,4 @@ Clears all values from storage.
 
 #### Defined in
 
-[src/services/routing/storageManager.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/storageManager.ts#L49)
+[src/services/routing/storageManager.ts:49](https://github.com/sledgejs/proto/blob/master/src/services/routing/storageManager.ts#L49)

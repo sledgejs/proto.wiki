@@ -44,7 +44,7 @@ Manages static and dynamic props which enables the structured dependency sharing
 
 #### Defined in
 
-[src/core/props/propManager.ts:10](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L10)
+[src/core/props/propManager.ts:10](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L10)
 
 ## Methods
 
@@ -66,7 +66,7 @@ Sets properties on this manager.
 
 #### Defined in
 
-[src/core/props/propManager.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L49)
+[src/core/props/propManager.ts:49](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L49)
 
 ___
 
@@ -95,7 +95,7 @@ Sets a property on this manager.
 
 #### Defined in
 
-[src/core/props/propManager.ts:58](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L58)
+[src/core/props/propManager.ts:58](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L58)
 
 ___
 
@@ -159,7 +159,7 @@ manager.get('prop') // -> () => 'fn'
 
 #### Defined in
 
-[src/core/props/propManager.ts:89](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L89)
+[src/core/props/propManager.ts:89](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L89)
 
 ___
 
@@ -191,7 +191,7 @@ This method always returns `null` instead of `undefined`.
 
 #### Defined in
 
-[src/core/props/propManager.ts:112](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L112)
+[src/core/props/propManager.ts:112](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L112)
 
 ___
 
@@ -219,7 +219,7 @@ Deletes a property from this manager.
 
 #### Defined in
 
-[src/core/props/propManager.ts:127](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L127)
+[src/core/props/propManager.ts:127](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L127)
 
 ___
 
@@ -249,7 +249,7 @@ when a new property value is set.
 
 #### Defined in
 
-[src/core/props/propManager.ts:136](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L136)
+[src/core/props/propManager.ts:136](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L136)
 
 ___
 
@@ -279,4 +279,4 @@ before an old property value will be replaced.
 
 #### Defined in
 
-[src/core/props/propManager.ts:153](https://github.com/sledgejs/proto/blob/45a90d4/src/core/props/propManager.ts#L153)
+[src/core/props/propManager.ts:153](https://github.com/sledgejs/proto/blob/master/src/core/props/propManager.ts#L153)

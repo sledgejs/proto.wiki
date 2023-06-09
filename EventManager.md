@@ -44,7 +44,7 @@ Simple event manager for emitting events and registering listeners.
 
 #### Defined in
 
-[src/core/events/eventManager.ts:9](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/eventManager.ts#L9)
+[src/core/events/eventManager.ts:9](https://github.com/sledgejs/proto/blob/master/src/core/events/eventManager.ts#L9)
 
 ## Methods
 
@@ -73,7 +73,7 @@ Emits an event using the provided type and payload.
 
 #### Defined in
 
-[src/core/events/eventManager.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/eventManager.ts#L20)
+[src/core/events/eventManager.ts:20](https://github.com/sledgejs/proto/blob/master/src/core/events/eventManager.ts#L20)
 
 ___
 
@@ -95,7 +95,7 @@ Registers an event listener to this manager.
 
 #### Defined in
 
-[src/core/events/eventManager.ts:37](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/eventManager.ts#L37)
+[src/core/events/eventManager.ts:37](https://github.com/sledgejs/proto/blob/master/src/core/events/eventManager.ts#L37)
 
 ___
 
@@ -117,7 +117,7 @@ Removes an event listener from this manager.
 
 #### Defined in
 
-[src/core/events/eventManager.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/eventManager.ts#L44)
+[src/core/events/eventManager.ts:44](https://github.com/sledgejs/proto/blob/master/src/core/events/eventManager.ts#L44)
 
 ___
 
@@ -146,7 +146,7 @@ Registers an event handler for a particular event.
 
 #### Defined in
 
-[src/core/events/eventManager.ts:51](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/eventManager.ts#L51)
+[src/core/events/eventManager.ts:51](https://github.com/sledgejs/proto/blob/master/src/core/events/eventManager.ts#L51)
 
 ___
 
@@ -175,4 +175,4 @@ Removes an event handler for a particular event.
 
 #### Defined in
 
-[src/core/events/eventManager.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/core/events/eventManager.ts#L66)
+[src/core/events/eventManager.ts:66](https://github.com/sledgejs/proto/blob/master/src/core/events/eventManager.ts#L66)

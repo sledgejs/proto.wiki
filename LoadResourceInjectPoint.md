@@ -22,7 +22,7 @@ scripts and stylesheets within the <head> tag.
 
 #### Defined in
 
-[src/services/resource/resourceSchema.ts:11](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceSchema.ts#L11)
+[src/services/resource/resourceSchema.ts:11](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceSchema.ts#L11)
 
 ___
 
@@ -35,7 +35,7 @@ scripts and stylesheets within the <head> tag.
 
 #### Defined in
 
-[src/services/resource/resourceSchema.ts:17](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceSchema.ts#L17)
+[src/services/resource/resourceSchema.ts:17](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceSchema.ts#L17)
 
 ___
 
@@ -48,7 +48,7 @@ scripts and stylesheets within the <body> tag.
 
 #### Defined in
 
-[src/services/resource/resourceSchema.ts:23](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceSchema.ts#L23)
+[src/services/resource/resourceSchema.ts:23](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceSchema.ts#L23)
 
 ___
 
@@ -61,4 +61,4 @@ scripts and stylesheets within the <body> tag.
 
 #### Defined in
 
-[src/services/resource/resourceSchema.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceSchema.ts#L29)
+[src/services/resource/resourceSchema.ts:29](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceSchema.ts#L29)

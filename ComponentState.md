@@ -20,7 +20,7 @@ General purpose list of component states.
 
 #### Defined in
 
-[src/components/componentSchema.ts:37](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L37)
+[src/components/componentSchema.ts:37](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L37)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:38](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L38)
+[src/components/componentSchema.ts:38](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L38)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L39)
+[src/components/componentSchema.ts:39](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L39)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L40)
+[src/components/componentSchema.ts:40](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L40)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L41)
+[src/components/componentSchema.ts:41](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L41)

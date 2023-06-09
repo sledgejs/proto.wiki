@@ -25,7 +25,7 @@ Qualified type for auth flow responses.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:99](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L99)
+[src/services/auth/authSchema.ts:99](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L99)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:100](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L100)
+[src/services/auth/authSchema.ts:100](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L100)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:101](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L101)
+[src/services/auth/authSchema.ts:101](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L101)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:102](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L102)
+[src/services/auth/authSchema.ts:102](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L102)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:103](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L103)
+[src/services/auth/authSchema.ts:103](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L103)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:104](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L104)
+[src/services/auth/authSchema.ts:104](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L104)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:105](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L105)
+[src/services/auth/authSchema.ts:105](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L105)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:106](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L106)
+[src/services/auth/authSchema.ts:106](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L106)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:107](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L107)
+[src/services/auth/authSchema.ts:107](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L107)
 
 ___
 
@@ -115,4 +115,4 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L108)
+[src/services/auth/authSchema.ts:108](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L108)

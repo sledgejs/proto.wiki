@@ -65,7 +65,7 @@ Wraps a GraphQL subscription in an object similar to a task.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L28)
+[src/services/api/graphQlSubscription.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L28)
 
 ## Properties
 
@@ -81,7 +81,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -98,7 +98,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -111,7 +111,7 @@ the events received by the subscription.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:69](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L69)
+[src/services/api/graphQlSubscription.ts:69](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L69)
 
 ## Accessors
 
@@ -127,7 +127,7 @@ Returns the query document of this subscription.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L47)
+[src/services/api/graphQlSubscription.ts:47](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L47)
 
 ___
 
@@ -143,7 +143,7 @@ Returns the query variables of this subscription.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L54)
+[src/services/api/graphQlSubscription.ts:54](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L54)
 
 ___
 
@@ -159,7 +159,7 @@ Returns the operation name of this request.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:61](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L61)
+[src/services/api/graphQlSubscription.ts:61](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L61)
 
 ___
 
@@ -175,7 +175,7 @@ Async iterable which yields each event emitted by the observable.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L78)
+[src/services/api/graphQlSubscription.ts:78](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L78)
 
 ## Methods
 
@@ -191,7 +191,7 @@ Starts the subscription and subscribes to its events.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:85](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L85)
+[src/services/api/graphQlSubscription.ts:85](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L85)
 
 ___
 
@@ -207,4 +207,4 @@ Stops the subscription and disposes of the associated resources.
 
 #### Defined in
 
-[src/services/api/graphQlSubscription.ts:104](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSubscription.ts#L104)
+[src/services/api/graphQlSubscription.ts:104](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSubscription.ts#L104)

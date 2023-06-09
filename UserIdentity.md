@@ -52,7 +52,7 @@ This implementation is a stub and is used as a sample.
 
 #### Defined in
 
-[src/services/auth/userIdentity.ts:22](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/userIdentity.ts#L22)
+[src/services/auth/userIdentity.ts:22](https://github.com/sledgejs/proto/blob/master/src/services/auth/userIdentity.ts#L22)
 
 ## Properties
 
@@ -68,7 +68,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -85,7 +85,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/userIdentity.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/userIdentity.ts#L29)
+[src/services/auth/userIdentity.ts:29](https://github.com/sledgejs/proto/blob/master/src/services/auth/userIdentity.ts#L29)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/userIdentity.ts:30](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/userIdentity.ts#L30)
+[src/services/auth/userIdentity.ts:30](https://github.com/sledgejs/proto/blob/master/src/services/auth/userIdentity.ts#L30)
 
 ## Accessors
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/userIdentity.ts:32](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/userIdentity.ts#L32)
+[src/services/auth/userIdentity.ts:32](https://github.com/sledgejs/proto/blob/master/src/services/auth/userIdentity.ts#L32)
 
 ___
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/userIdentity.ts:36](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/userIdentity.ts#L36)
+[src/services/auth/userIdentity.ts:36](https://github.com/sledgejs/proto/blob/master/src/services/auth/userIdentity.ts#L36)
 
 ___
 
@@ -147,4 +147,4 @@ ___
 
 #### Defined in
 
-[src/services/auth/userIdentity.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/userIdentity.ts#L40)
+[src/services/auth/userIdentity.ts:40](https://github.com/sledgejs/proto/blob/master/src/services/auth/userIdentity.ts#L40)

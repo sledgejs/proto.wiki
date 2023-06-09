@@ -58,7 +58,7 @@ Creates a new instance of [UiService](../wiki/UiService).
 
 #### Defined in
 
-[src/services/ui/uiService.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L19)
+[src/services/ui/uiService.ts:19](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L19)
 
 ## Properties
 
@@ -74,7 +74,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -91,7 +91,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -107,7 +107,7 @@ The qualified service name.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:27](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L27)
+[src/services/ui/uiService.ts:27](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L27)
 
 ___
 
@@ -119,7 +119,7 @@ The current x-coordinate of the pointer while dragging.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L34)
+[src/services/ui/uiService.ts:34](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L34)
 
 ___
 
@@ -131,7 +131,7 @@ The current y-coordinate of the pointer while dragging.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L39)
+[src/services/ui/uiService.ts:39](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L39)
 
 ___
 
@@ -143,7 +143,7 @@ The current drag target of the pointer while dragging.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L44)
+[src/services/ui/uiService.ts:44](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L44)
 
 ___
 
@@ -155,7 +155,7 @@ Gets the current drag status of the UI.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L49)
+[src/services/ui/uiService.ts:49](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L49)
 
 ## Methods
 
@@ -169,7 +169,7 @@ Gets the current drag status of the UI.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:51](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L51)
+[src/services/ui/uiService.ts:51](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L51)
 
 ___
 
@@ -183,7 +183,7 @@ ___
 
 #### Defined in
 
-[src/services/ui/uiService.ts:62](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L62)
+[src/services/ui/uiService.ts:62](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L62)
 
 ___
 
@@ -205,7 +205,7 @@ Handler for the root `pointerdown` event.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:75](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L75)
+[src/services/ui/uiService.ts:75](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L75)
 
 ___
 
@@ -227,7 +227,7 @@ Handler for the root `pointerup` event.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:83](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L83)
+[src/services/ui/uiService.ts:83](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L83)
 
 ___
 
@@ -249,7 +249,7 @@ Handler for the root `pointercancel` event.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:91](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L91)
+[src/services/ui/uiService.ts:91](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L91)
 
 ___
 
@@ -271,7 +271,7 @@ Handler for the root `dragstart` event.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:99](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L99)
+[src/services/ui/uiService.ts:99](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L99)
 
 ___
 
@@ -293,7 +293,7 @@ Handler for the root `dragend` event.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:107](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L107)
+[src/services/ui/uiService.ts:107](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L107)
 
 ___
 
@@ -315,4 +315,4 @@ Handler for the root `drop` event.
 
 #### Defined in
 
-[src/services/ui/uiService.ts:116](https://github.com/sledgejs/proto/blob/45a90d4/src/services/ui/uiService.ts#L116)
+[src/services/ui/uiService.ts:116](https://github.com/sledgejs/proto/blob/master/src/services/ui/uiService.ts#L116)

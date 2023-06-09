@@ -84,7 +84,7 @@ used by all activity implementations in the application.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L26)
+[src/activities/baseActivity.ts:26](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L26)
 
 ## Properties
 
@@ -96,7 +96,7 @@ Delegate which manages all the logic for the activity.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:36](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L36)
+[src/activities/baseActivity.ts:36](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L36)
 
 ___
 
@@ -112,7 +112,7 @@ Gets a locally unique identifier for the activity.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L39)
+[src/activities/baseActivity.ts:39](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L39)
 
 ___
 
@@ -128,7 +128,7 @@ Gets the user-defined label for the activity.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:42](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L42)
+[src/activities/baseActivity.ts:42](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L42)
 
 ___
 
@@ -144,7 +144,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -161,7 +161,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Accessors
 
@@ -181,7 +181,7 @@ The model which owns this activity.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L45)
+[src/activities/baseActivity.ts:45](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L45)
 
 ___
 
@@ -203,7 +203,7 @@ Otherwise `null` will be returned and the activity will not be abortable.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:50](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L50)
+[src/activities/baseActivity.ts:50](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L50)
 
 ___
 
@@ -223,7 +223,7 @@ Gets a promise that resolves with the result of the activity, once the activity 
 
 #### Defined in
 
-[src/activities/baseActivity.ts:55](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L55)
+[src/activities/baseActivity.ts:55](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L55)
 
 ___
 
@@ -243,7 +243,7 @@ Gets the status of the activity.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:60](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L60)
+[src/activities/baseActivity.ts:60](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L60)
 
 ___
 
@@ -263,7 +263,7 @@ Gets the result the activity settled with.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L66)
+[src/activities/baseActivity.ts:66](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L66)
 
 ___
 
@@ -283,7 +283,7 @@ Gets the value part of the result, or `null` if the activity hasn't settled or i
 
 #### Defined in
 
-[src/activities/baseActivity.ts:72](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L72)
+[src/activities/baseActivity.ts:72](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L72)
 
 ___
 
@@ -303,7 +303,7 @@ Gets the error part of the result, or `null` if the activity hasn't settled or i
 
 #### Defined in
 
-[src/activities/baseActivity.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L78)
+[src/activities/baseActivity.ts:78](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L78)
 
 ___
 
@@ -323,7 +323,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Idle](../wiki/Ac
 
 #### Defined in
 
-[src/activities/baseActivity.ts:84](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L84)
+[src/activities/baseActivity.ts:84](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L84)
 
 ___
 
@@ -343,7 +343,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Started](../wiki
 
 #### Defined in
 
-[src/activities/baseActivity.ts:90](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L90)
+[src/activities/baseActivity.ts:90](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L90)
 
 ___
 
@@ -363,7 +363,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Completed](../wi
 
 #### Defined in
 
-[src/activities/baseActivity.ts:96](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L96)
+[src/activities/baseActivity.ts:96](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L96)
 
 ___
 
@@ -383,7 +383,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Error](../wiki/A
 
 #### Defined in
 
-[src/activities/baseActivity.ts:102](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L102)
+[src/activities/baseActivity.ts:102](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L102)
 
 ___
 
@@ -403,7 +403,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Error](../wiki/A
 
 #### Defined in
 
-[src/activities/baseActivity.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L108)
+[src/activities/baseActivity.ts:108](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L108)
 
 ___
 
@@ -423,7 +423,7 @@ Returns `true` if either [isCompleted](../wiki/IActivity#iscompleted) or [isErro
 
 #### Defined in
 
-[src/activities/baseActivity.ts:114](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L114)
+[src/activities/baseActivity.ts:114](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L114)
 
 ___
 
@@ -443,7 +443,7 @@ Returns `true` if the activity has settled with an error and the error itself ha
 
 #### Defined in
 
-[src/activities/baseActivity.ts:120](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L120)
+[src/activities/baseActivity.ts:120](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L120)
 
 ## Methods
 
@@ -465,7 +465,7 @@ A Promise that gets resolved with the activity result once the activity settles.
 
 #### Defined in
 
-[src/activities/baseActivity.ts:126](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L126)
+[src/activities/baseActivity.ts:126](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L126)
 
 ___
 
@@ -479,7 +479,7 @@ ___
 
 #### Defined in
 
-[src/activities/baseActivity.ts:142](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L142)
+[src/activities/baseActivity.ts:142](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L142)
 
 ___
 
@@ -499,7 +499,7 @@ ___
 
 #### Defined in
 
-[src/activities/baseActivity.ts:144](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L144)
+[src/activities/baseActivity.ts:144](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L144)
 
 ___
 
@@ -519,4 +519,4 @@ ___
 
 #### Defined in
 
-[src/activities/baseActivity.ts:148](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/baseActivity.ts#L148)
+[src/activities/baseActivity.ts:148](https://github.com/sledgejs/proto/blob/master/src/activities/baseActivity.ts#L148)

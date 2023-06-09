@@ -18,7 +18,7 @@ General purpose list of component variations.
 
 #### Defined in
 
-[src/components/componentSchema.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L28)
+[src/components/componentSchema.ts:28](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L28)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L29)
+[src/components/componentSchema.ts:29](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L29)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:30](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L30)
+[src/components/componentSchema.ts:30](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L30)

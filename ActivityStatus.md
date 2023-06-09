@@ -22,7 +22,7 @@ The activity has not been started yet using [run](../wiki/ITask#run).
 
 #### Defined in
 
-[src/activities/activitySchema.ts:13](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L13)
+[src/activities/activitySchema.ts:13](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L13)
 
 ___
 
@@ -34,7 +34,7 @@ The activity has been started but it hasn't settled yet.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:18](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L18)
+[src/activities/activitySchema.ts:18](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L18)
 
 ___
 
@@ -46,7 +46,7 @@ The activity completed successfully, no error has occurred and a value has been 
 
 #### Defined in
 
-[src/activities/activitySchema.ts:23](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L23)
+[src/activities/activitySchema.ts:23](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L23)
 
 ___
 
@@ -58,7 +58,7 @@ The activity failed with an unrecoverable error.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L28)
+[src/activities/activitySchema.ts:28](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L28)
 
 ___
 
@@ -70,4 +70,4 @@ The activity was canceled by the user.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:33](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L33)
+[src/activities/activitySchema.ts:33](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L33)

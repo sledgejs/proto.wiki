@@ -57,7 +57,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -74,7 +74,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -86,7 +86,7 @@ Gets a locally unique identifier for the task.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:50](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L50)
+[src/tasks/taskSchema.ts:50](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L50)
 
 ___
 
@@ -98,7 +98,7 @@ Gets the user-defined label for the task.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:55](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L55)
+[src/tasks/taskSchema.ts:55](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L55)
 
 ___
 
@@ -112,7 +112,7 @@ Otherwise `null` will be returned and the task will not be abortable.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:62](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L62)
+[src/tasks/taskSchema.ts:62](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L62)
 
 ___
 
@@ -128,7 +128,7 @@ The `Promise` never rejects, since the error will be contained in the [result](.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:68](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L68)
+[src/tasks/taskSchema.ts:68](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L68)
 
 ___
 
@@ -140,7 +140,7 @@ Gets the status of the task.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:73](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L73)
+[src/tasks/taskSchema.ts:73](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L73)
 
 ___
 
@@ -152,7 +152,7 @@ Gets the result the task settled with.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L78)
+[src/tasks/taskSchema.ts:78](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L78)
 
 ___
 
@@ -164,7 +164,7 @@ Gets the value part of the result, or `null` if the Task hasn't settled or it fa
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:83](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L83)
+[src/tasks/taskSchema.ts:83](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L83)
 
 ___
 
@@ -176,7 +176,7 @@ Gets the error part of the result, or `null` if the Task hasn't settled or it co
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:88](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L88)
+[src/tasks/taskSchema.ts:88](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L88)
 
 ___
 
@@ -188,7 +188,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Idle](../wiki/TaskSt
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:93](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L93)
+[src/tasks/taskSchema.ts:93](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L93)
 
 ___
 
@@ -200,7 +200,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Running](../wiki/Tas
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:98](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L98)
+[src/tasks/taskSchema.ts:98](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L98)
 
 ___
 
@@ -212,7 +212,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Completed](../wiki/T
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:103](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L103)
+[src/tasks/taskSchema.ts:103](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L103)
 
 ___
 
@@ -224,7 +224,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Error](../wiki/TaskS
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L108)
+[src/tasks/taskSchema.ts:108](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L108)
 
 ___
 
@@ -236,7 +236,7 @@ Returns `true` if either [isCompleted](../wiki/ITask#iscompleted) or [isError](.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:113](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L113)
+[src/tasks/taskSchema.ts:113](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L113)
 
 ___
 
@@ -248,7 +248,7 @@ Returns `true` if the Task has settled with an error and the error itself has th
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:118](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L118)
+[src/tasks/taskSchema.ts:118](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L118)
 
 ## Methods
 
@@ -266,4 +266,4 @@ A Promise that gets resolved with the task result once the task settles.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:124](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L124)
+[src/tasks/taskSchema.ts:124](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L124)

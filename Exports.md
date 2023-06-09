@@ -21,7 +21,7 @@ Describes the changes to apply to a form state through a [FormHook](../wiki/Expo
 
 #### Defined in
 
-[src/components/form/formSchema.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/formSchema.ts#L20)
+[src/components/form/formSchema.ts:20](https://github.com/sledgejs/proto/blob/master/src/components/form/formSchema.ts#L20)
 
 ___
 
@@ -49,7 +49,7 @@ and can return updates to be applied to the state.
 
 #### Defined in
 
-[src/components/form/formSchema.ts:36](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/formSchema.ts#L36)
+[src/components/form/formSchema.ts:36](https://github.com/sledgejs/proto/blob/master/src/components/form/formSchema.ts#L36)
 
 ___
 
@@ -77,7 +77,7 @@ in order to execute custom behavior and not update the state.
 
 #### Defined in
 
-[src/components/form/formSchema.ts:46](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/formSchema.ts#L46)
+[src/components/form/formSchema.ts:46](https://github.com/sledgejs/proto/blob/master/src/components/form/formSchema.ts#L46)
 
 ___
 
@@ -101,7 +101,7 @@ Describes the changes to apply to an input state through an [InputHook](../wiki/
 
 #### Defined in
 
-[src/components/form/inputSchema.ts:65](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputSchema.ts#L65)
+[src/components/form/inputSchema.ts:65](https://github.com/sledgejs/proto/blob/master/src/components/form/inputSchema.ts#L65)
 
 ___
 
@@ -129,7 +129,7 @@ and can return updates to be applied to the state.
 
 #### Defined in
 
-[src/components/form/inputSchema.ts:82](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputSchema.ts#L82)
+[src/components/form/inputSchema.ts:82](https://github.com/sledgejs/proto/blob/master/src/components/form/inputSchema.ts#L82)
 
 ___
 
@@ -157,7 +157,7 @@ in order to execute custom behavior and not update the state.
 
 #### Defined in
 
-[src/components/form/inputSchema.ts:92](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputSchema.ts#L92)
+[src/components/form/inputSchema.ts:92](https://github.com/sledgejs/proto/blob/master/src/components/form/inputSchema.ts#L92)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-[src/components/memo/memoSchema.ts:4](https://github.com/sledgejs/proto/blob/45a90d4/src/components/memo/memoSchema.ts#L4)
+[src/components/memo/memoSchema.ts:4](https://github.com/sledgejs/proto/blob/master/src/components/memo/memoSchema.ts#L4)
 
 ___
 
@@ -186,7 +186,7 @@ The information to display in a [Memo](../wiki/Exports#memo) component.
 
 #### Defined in
 
-[src/components/memo/memoSchema.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/components/memo/memoSchema.ts#L19)
+[src/components/memo/memoSchema.ts:19](https://github.com/sledgejs/proto/blob/master/src/components/memo/memoSchema.ts#L19)
 
 ___
 
@@ -218,7 +218,7 @@ Function which can be batched.
 
 #### Defined in
 
-[src/core/async/batch.ts:7](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/batch.ts#L7)
+[src/core/async/batch.ts:7](https://github.com/sledgejs/proto/blob/master/src/core/async/batch.ts#L7)
 
 ___
 
@@ -236,7 +236,7 @@ List of functions which can be batched.
 
 #### Defined in
 
-[src/core/async/batch.ts:12](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/batch.ts#L12)
+[src/core/async/batch.ts:12](https://github.com/sledgejs/proto/blob/master/src/core/async/batch.ts#L12)
 
 ___
 
@@ -254,7 +254,7 @@ Utility type to mark a type as possibly being `null` or `undefined`.
 
 #### Defined in
 
-[src/core/types.ts:7](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L7)
+[src/core/types.ts:7](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L7)
 
 ___
 
@@ -273,7 +273,7 @@ and also being a `Partial<T>` version of it.
 
 #### Defined in
 
-[src/core/types.ts:13](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L13)
+[src/core/types.ts:13](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L13)
 
 ___
 
@@ -291,7 +291,7 @@ Utility type to mark a type as having all its fields possibly `null` or `undefin
 
 #### Defined in
 
-[src/core/types.ts:18](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L18)
+[src/core/types.ts:18](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L18)
 
 ___
 
@@ -309,7 +309,7 @@ Utility type to mark a type as having all its fields possibly `null`.
 
 #### Defined in
 
-[src/core/types.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L25)
+[src/core/types.ts:25](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L25)
 
 ___
 
@@ -327,7 +327,7 @@ Utility type to mark a type as requiring all its fields to never be `null`.
 
 #### Defined in
 
-[src/core/types.ts:32](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L32)
+[src/core/types.ts:32](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L32)
 
 ___
 
@@ -339,7 +339,7 @@ Utility type to represent all object literals.
 
 #### Defined in
 
-[src/core/types.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L39)
+[src/core/types.ts:39](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L39)
 
 ___
 
@@ -351,7 +351,7 @@ Utility type to represent native TS enums as objects.
 
 #### Defined in
 
-[src/core/types.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L44)
+[src/core/types.ts:44](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L44)
 
 ___
 
@@ -363,7 +363,7 @@ Utility type to represent a key in an object.
 
 #### Defined in
 
-[src/core/types.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L49)
+[src/core/types.ts:49](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L49)
 
 ___
 
@@ -391,7 +391,7 @@ Utility type to represent a constructor in a class.
 
 #### Defined in
 
-[src/core/types.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L54)
+[src/core/types.ts:54](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L54)
 
 ___
 
@@ -424,7 +424,7 @@ Utility type to represent a callable function.
 
 #### Defined in
 
-[src/core/types.ts:59](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L59)
+[src/core/types.ts:59](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L59)
 
 ___
 
@@ -458,7 +458,7 @@ Utility type to represent a predicate function to be used in filter-like functio
 
 #### Defined in
 
-[src/core/types.ts:64](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L64)
+[src/core/types.ts:64](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L64)
 
 ___
 
@@ -483,7 +483,7 @@ Generic type for representing a (start, end) interval.
 
 #### Defined in
 
-[src/core/types.ts:69](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L69)
+[src/core/types.ts:69](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L69)
 
 ___
 
@@ -495,7 +495,7 @@ Specialized type for representing a DateTime interval, using Dayjs.
 
 #### Defined in
 
-[src/core/types.ts:77](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L77)
+[src/core/types.ts:77](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L77)
 
 ___
 
@@ -507,7 +507,7 @@ Specialized type for representing a number interval.
 
 #### Defined in
 
-[src/core/types.ts:82](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L82)
+[src/core/types.ts:82](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L82)
 
 ___
 
@@ -525,7 +525,7 @@ Extendable type for initializing objects which support aborting.
 
 #### Defined in
 
-[src/core/types.ts:87](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L87)
+[src/core/types.ts:87](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L87)
 
 ___
 
@@ -543,7 +543,7 @@ Extendable type for passing parameters to functions which support aborting.
 
 #### Defined in
 
-[src/core/types.ts:94](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L94)
+[src/core/types.ts:94](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L94)
 
 ___
 
@@ -563,7 +563,7 @@ See the documentation on Error handling for more details.
 
 #### Defined in
 
-[src/core/types.ts:110](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L110)
+[src/core/types.ts:110](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L110)
 
 ___
 
@@ -583,7 +583,7 @@ See the documentation on Error handling for more details.
 
 #### Defined in
 
-[src/core/types.ts:123](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L123)
+[src/core/types.ts:123](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L123)
 
 ___
 
@@ -605,7 +605,7 @@ Properties object used to create an [Error](../wiki/Error).
 
 #### Defined in
 
-[src/errors/error.ts:7](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/error.ts#L7)
+[src/errors/error.ts:7](https://github.com/sledgejs/proto/blob/master/src/errors/error.ts#L7)
 
 ___
 
@@ -627,7 +627,7 @@ to a specific [ErrorCode](../wiki/ErrorCode).
 
 #### Defined in
 
-[src/errors/errorSchema.ts:8](https://github.com/sledgejs/proto/blob/45a90d4/src/errors/errorSchema.ts#L8)
+[src/errors/errorSchema.ts:8](https://github.com/sledgejs/proto/blob/master/src/errors/errorSchema.ts#L8)
 
 ___
 
@@ -654,7 +654,7 @@ Object used in error lookups to map a set of properties to a specific route.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L39)
+[src/routes/routeSchema.ts:39](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L39)
 
 ___
 
@@ -674,7 +674,7 @@ about the route it matched.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:74](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L74)
+[src/routes/routeSchema.ts:74](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L74)
 
 ___
 
@@ -698,7 +698,7 @@ action which triggered the change.
 
 #### Defined in
 
-[src/routes/routeSchema.ts:95](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/routeSchema.ts#L95)
+[src/routes/routeSchema.ts:95](https://github.com/sledgejs/proto/blob/master/src/routes/routeSchema.ts#L95)
 
 ___
 
@@ -730,7 +730,7 @@ The callback which executes the custom implementation of the request.
 
 #### Defined in
 
-[src/services/api/apiInteropSchema.ts:64](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiInteropSchema.ts#L64)
+[src/services/api/apiInteropSchema.ts:64](https://github.com/sledgejs/proto/blob/master/src/services/api/apiInteropSchema.ts#L64)
 
 ___
 
@@ -749,7 +749,7 @@ Shared parameters for initializing and running all types of GraphQL operations.
 
 #### Defined in
 
-[src/services/api/graphQlSchema.ts:10](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSchema.ts#L10)
+[src/services/api/graphQlSchema.ts:10](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSchema.ts#L10)
 
 ___
 
@@ -768,7 +768,7 @@ Parameters for initializing and running a GraphQL query.
 
 #### Defined in
 
-[src/services/api/graphQlSchema.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSchema.ts#L25)
+[src/services/api/graphQlSchema.ts:25](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSchema.ts#L25)
 
 ___
 
@@ -787,7 +787,7 @@ Parameters for initializing and running a GraphQL mutation.
 
 #### Defined in
 
-[src/services/api/graphQlSchema.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSchema.ts#L39)
+[src/services/api/graphQlSchema.ts:39](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSchema.ts#L39)
 
 ___
 
@@ -806,7 +806,7 @@ Parameters for initializing and running a GraphQL subscription.
 
 #### Defined in
 
-[src/services/api/graphQlSchema.ts:53](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSchema.ts#L53)
+[src/services/api/graphQlSchema.ts:53](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSchema.ts#L53)
 
 ___
 
@@ -825,7 +825,7 @@ Union type for representing all parameters for initializing and running a GraphQ
 
 #### Defined in
 
-[src/services/api/graphQlSchema.ts:67](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlSchema.ts#L67)
+[src/services/api/graphQlSchema.ts:67](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlSchema.ts#L67)
 
 ___
 
@@ -840,7 +840,7 @@ you also need to provide a `permit` and an `identity`.
 
 #### Defined in
 
-[src/services/auth/authContext.ts:13](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authContext.ts#L13)
+[src/services/auth/authContext.ts:13](https://github.com/sledgejs/proto/blob/master/src/services/auth/authContext.ts#L13)
 
 ___
 
@@ -860,7 +860,7 @@ Represents the response returned by an auth flow.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:114](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L114)
+[src/services/auth/authSchema.ts:114](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L114)
 
 ___
 
@@ -886,7 +886,7 @@ in the future for stylesheet loaders as well.
 
 #### Defined in
 
-[src/services/resource/resourceSchema.ts:36](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceSchema.ts#L36)
+[src/services/resource/resourceSchema.ts:36](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceSchema.ts#L36)
 
 ___
 
@@ -916,7 +916,7 @@ Lookup table for a Service type based on its qualified name.
 
 #### Defined in
 
-[src/services/serviceSchema.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L44)
+[src/services/serviceSchema.ts:44](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L44)
 
 ___
 
@@ -926,7 +926,7 @@ ___
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:5](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L5)
+[src/tasks/taskSchema.ts:5](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L5)
 
 ___
 
@@ -953,7 +953,7 @@ that will be invoked by the task and contains the actual logic of the task.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:37](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L37)
+[src/tasks/taskSchema.ts:37](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L37)
 
 ## Functions
 
@@ -977,7 +977,7 @@ loading masks, redirecting, etc.
 
 #### Defined in
 
-[src/components/auth/authFlowResponseInterpreter.tsx:23](https://github.com/sledgejs/proto/blob/45a90d4/src/components/auth/authFlowResponseInterpreter.tsx#L23)
+[src/components/auth/authFlowResponseInterpreter.tsx:23](https://github.com/sledgejs/proto/blob/master/src/components/auth/authFlowResponseInterpreter.tsx#L23)
 
 ___
 
@@ -1001,7 +1001,7 @@ in all kinds of UI components.
 
 #### Defined in
 
-[src/components/memo/memo.tsx:17](https://github.com/sledgejs/proto/blob/45a90d4/src/components/memo/memo.tsx#L17)
+[src/components/memo/memo.tsx:17](https://github.com/sledgejs/proto/blob/master/src/components/memo/memo.tsx#L17)
 
 ___
 
@@ -1018,7 +1018,7 @@ the history anymore. The updates are passed to the [RoutingService](../wiki/Rout
 
 #### Defined in
 
-[src/components/routing/routingInterceptor.tsx:11](https://github.com/sledgejs/proto/blob/45a90d4/src/components/routing/routingInterceptor.tsx#L11)
+[src/components/routing/routingInterceptor.tsx:11](https://github.com/sledgejs/proto/blob/master/src/components/routing/routingInterceptor.tsx#L11)
 
 ___
 
@@ -1049,7 +1049,7 @@ Returns the result of the last function call.
 
 #### Defined in
 
-[src/core/async/batch.ts:22](https://github.com/sledgejs/proto/blob/45a90d4/src/core/async/batch.ts#L22)
+[src/core/async/batch.ts:22](https://github.com/sledgejs/proto/blob/master/src/core/async/batch.ts#L22)
 
 ___
 
@@ -1070,7 +1070,7 @@ Starts the application with the following steps:
 
 #### Defined in
 
-[src/integration/init.tsx:19](https://github.com/sledgejs/proto/blob/45a90d4/src/integration/init.tsx#L19)
+[src/integration/init.tsx:19](https://github.com/sledgejs/proto/blob/master/src/integration/init.tsx#L19)
 
 ___
 
@@ -1097,7 +1097,7 @@ Adds to a page an authentication route behavior.
 
 #### Defined in
 
-[src/routes/auth/authRoute.tsx:17](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/auth/authRoute.tsx#L17)
+[src/routes/auth/authRoute.tsx:17](https://github.com/sledgejs/proto/blob/master/src/routes/auth/authRoute.tsx#L17)
 
 ___
 
@@ -1121,7 +1121,7 @@ The page will be rendered as is, without any kind of additional logic.
 
 #### Defined in
 
-[src/routes/direct/directRoute.tsx:10](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/direct/directRoute.tsx#L10)
+[src/routes/direct/directRoute.tsx:10](https://github.com/sledgejs/proto/blob/master/src/routes/direct/directRoute.tsx#L10)
 
 ___
 
@@ -1148,7 +1148,7 @@ Adds to a page a private route behavior.
 
 #### Defined in
 
-[src/routes/private/privateRoute.tsx:17](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/private/privateRoute.tsx#L17)
+[src/routes/private/privateRoute.tsx:17](https://github.com/sledgejs/proto/blob/master/src/routes/private/privateRoute.tsx#L17)
 
 ___
 
@@ -1175,7 +1175,7 @@ Adds to a page a public route behavior.
 
 #### Defined in
 
-[src/routes/public/publicRoute.tsx:17](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/public/publicRoute.tsx#L17)
+[src/routes/public/publicRoute.tsx:17](https://github.com/sledgejs/proto/blob/master/src/routes/public/publicRoute.tsx#L17)
 
 ___
 
@@ -1206,7 +1206,7 @@ network connectivity, parameters and result decoding, and only delegate to the
 
 #### Defined in
 
-[src/services/api/apiRequestHelpers.ts:48](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiRequestHelpers.ts#L48)
+[src/services/api/apiRequestHelpers.ts:48](https://github.com/sledgejs/proto/blob/master/src/services/api/apiRequestHelpers.ts#L48)
 
 ___
 
@@ -1237,7 +1237,7 @@ Executes a GraphQL query using the provided arguments.
 
 #### Defined in
 
-[src/services/api/graphQlHelpers.ts:27](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlHelpers.ts#L27)
+[src/services/api/graphQlHelpers.ts:27](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlHelpers.ts#L27)
 
 ___
 
@@ -1268,7 +1268,7 @@ Executes a GraphQL mutation using the provided arguments.
 
 #### Defined in
 
-[src/services/api/graphQlHelpers.ts:62](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlHelpers.ts#L62)
+[src/services/api/graphQlHelpers.ts:62](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlHelpers.ts#L62)
 
 ___
 
@@ -1300,4 +1300,4 @@ resulting `Observable` instance.
 
 #### Defined in
 
-[src/services/api/graphQlHelpers.ts:110](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/graphQlHelpers.ts#L110)
+[src/services/api/graphQlHelpers.ts:110](https://github.com/sledgejs/proto/blob/master/src/services/api/graphQlHelpers.ts#L110)

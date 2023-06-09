@@ -43,7 +43,7 @@ Backing object for form fields in the application.
 
 #### Defined in
 
-[src/components/form/fieldState.ts:16](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/fieldState.ts#L16)
+[src/components/form/fieldState.ts:16](https://github.com/sledgejs/proto/blob/master/src/components/form/fieldState.ts#L16)
 
 ## Properties
 
@@ -55,7 +55,7 @@ The child input which is contained by this field.
 
 #### Defined in
 
-[src/components/form/fieldState.ts:27](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/fieldState.ts#L27)
+[src/components/form/fieldState.ts:27](https://github.com/sledgejs/proto/blob/master/src/components/form/fieldState.ts#L27)
 
 ___
 
@@ -71,7 +71,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -88,7 +88,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Methods
 
@@ -111,7 +111,7 @@ If there is alreadty a child input attached, it will be overwritten.
 
 #### Defined in
 
-[src/components/form/fieldState.ts:33](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/fieldState.ts#L33)
+[src/components/form/fieldState.ts:33](https://github.com/sledgejs/proto/blob/master/src/components/form/fieldState.ts#L33)
 
 ___
 
@@ -127,4 +127,4 @@ Detaches the child input from this instance.
 
 #### Defined in
 
-[src/components/form/fieldState.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/fieldState.ts#L44)
+[src/components/form/fieldState.ts:44](https://github.com/sledgejs/proto/blob/master/src/components/form/fieldState.ts#L44)

@@ -59,7 +59,7 @@ helper getters based on the [loadTask](../wiki/BaseRouteState#loadtask).
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:18](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L18)
+[src/routes/baseRouteState.ts:18](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L18)
 
 ## Properties
 
@@ -75,7 +75,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -92,7 +92,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Accessors
 
@@ -108,7 +108,7 @@ The qualified route type of this route state.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L29)
+[src/routes/baseRouteState.ts:29](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L29)
 
 ___
 
@@ -124,7 +124,7 @@ Gets or sets the load task for this current instance.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L34)
+[src/routes/baseRouteState.ts:34](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L34)
 
 • `Abstract` `set` **loadTask**(`value`): `void`
 
@@ -140,7 +140,7 @@ Gets or sets the load task for this current instance.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L35)
+[src/routes/baseRouteState.ts:35](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L35)
 
 ___
 
@@ -156,7 +156,7 @@ Gets the resulting flow response from the load task, if the task has settled.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L40)
+[src/routes/baseRouteState.ts:40](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L40)
 
 ___
 
@@ -172,7 +172,7 @@ Returns `true` if the load task is running.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L47)
+[src/routes/baseRouteState.ts:47](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L47)
 
 ___
 
@@ -188,7 +188,7 @@ Returns the error which occured on the load task if the task failed.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L54)
+[src/routes/baseRouteState.ts:54](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L54)
 
 ___
 
@@ -205,7 +205,7 @@ Should be passed down to all inner async operations.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:64](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L64)
+[src/routes/baseRouteState.ts:64](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L64)
 
 ## Methods
 
@@ -221,7 +221,7 @@ Handler for when the React component is attached to the state.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:71](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L71)
+[src/routes/baseRouteState.ts:71](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L71)
 
 ___
 
@@ -237,4 +237,4 @@ Handler for when the React component is detached from the state.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:76](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L76)
+[src/routes/baseRouteState.ts:76](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L76)

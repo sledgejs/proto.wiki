@@ -21,7 +21,7 @@ An authenticated `AuthContext` is required for private routes.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:38](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L38)
+[src/services/auth/authSchema.ts:38](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L38)
 
 ___
 
@@ -35,4 +35,4 @@ if no authentication happened.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:45](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L45)
+[src/services/auth/authSchema.ts:45](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L45)

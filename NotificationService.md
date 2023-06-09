@@ -50,7 +50,7 @@ Creates a new instance of [NotificationService](../wiki/NotificationService).
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L26)
+[src/services/notification/notificationService.ts:26](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L26)
 
 ## Properties
 
@@ -66,7 +66,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -83,7 +83,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -99,7 +99,7 @@ The qualified service name.
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:32](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L32)
+[src/services/notification/notificationService.ts:32](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L32)
 
 ___
 
@@ -111,7 +111,7 @@ The list of active notifications that should be displayed in the UI.
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:37](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L37)
+[src/services/notification/notificationService.ts:37](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L37)
 
 ## Methods
 
@@ -133,7 +133,7 @@ Gets a notification by ID.
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:43](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L43)
+[src/services/notification/notificationService.ts:43](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L43)
 
 ___
 
@@ -158,7 +158,7 @@ Creates a new notification using the provided arguments and shows it in the UI.
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:55](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L55)
+[src/services/notification/notificationService.ts:55](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L55)
 
 ___
 
@@ -187,7 +187,7 @@ Shortcut for calling [notify](../wiki/NotificationService#notify) with the
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:82](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L82)
+[src/services/notification/notificationService.ts:82](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L82)
 
 ___
 
@@ -216,7 +216,7 @@ Shortcut for calling [notify](../wiki/NotificationService#notify) with the
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:96](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L96)
+[src/services/notification/notificationService.ts:96](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L96)
 
 ___
 
@@ -245,7 +245,7 @@ Shortcut for calling [notify](../wiki/NotificationService#notify) with the
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:110](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L110)
+[src/services/notification/notificationService.ts:110](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L110)
 
 ___
 
@@ -274,4 +274,4 @@ Shortcut for calling [notify](../wiki/NotificationService#notify) with the
 
 #### Defined in
 
-[src/services/notification/notificationService.ts:124](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notificationService.ts#L124)
+[src/services/notification/notificationService.ts:124](https://github.com/sledgejs/proto/blob/master/src/services/notification/notificationService.ts#L124)

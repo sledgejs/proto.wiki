@@ -48,7 +48,7 @@ Gets a locally unique identifier for the activity.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L47)
+[src/activities/activitySchema.ts:47](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L47)
 
 ___
 
@@ -60,7 +60,7 @@ Gets the user-defined label for the activity.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:52](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L52)
+[src/activities/activitySchema.ts:52](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L52)
 
 ___
 
@@ -72,7 +72,7 @@ The model which owns this activity.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:57](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L57)
+[src/activities/activitySchema.ts:57](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L57)
 
 ___
 
@@ -86,7 +86,7 @@ Otherwise `null` will be returned and the activity will not be abortable.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:64](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L64)
+[src/activities/activitySchema.ts:64](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L64)
 
 ___
 
@@ -102,7 +102,7 @@ The `Promise` never rejects, since the error will be contained in the [result](.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:71](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L71)
+[src/activities/activitySchema.ts:71](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L71)
 
 ___
 
@@ -114,7 +114,7 @@ Gets the status of the activity.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:76](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L76)
+[src/activities/activitySchema.ts:76](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L76)
 
 ___
 
@@ -126,7 +126,7 @@ Gets the result the activity settled with.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:81](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L81)
+[src/activities/activitySchema.ts:81](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L81)
 
 ___
 
@@ -138,7 +138,7 @@ Gets the value part of the result, or `null` if the activity hasn't settled or i
 
 #### Defined in
 
-[src/activities/activitySchema.ts:86](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L86)
+[src/activities/activitySchema.ts:86](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L86)
 
 ___
 
@@ -150,7 +150,7 @@ Gets the error part of the result, or `null` if the activity hasn't settled or i
 
 #### Defined in
 
-[src/activities/activitySchema.ts:91](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L91)
+[src/activities/activitySchema.ts:91](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L91)
 
 ___
 
@@ -162,7 +162,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Idle](../wiki/Ac
 
 #### Defined in
 
-[src/activities/activitySchema.ts:96](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L96)
+[src/activities/activitySchema.ts:96](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L96)
 
 ___
 
@@ -174,7 +174,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Started](../wiki
 
 #### Defined in
 
-[src/activities/activitySchema.ts:101](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L101)
+[src/activities/activitySchema.ts:101](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L101)
 
 ___
 
@@ -186,7 +186,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Completed](../wi
 
 #### Defined in
 
-[src/activities/activitySchema.ts:106](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L106)
+[src/activities/activitySchema.ts:106](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L106)
 
 ___
 
@@ -198,7 +198,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Error](../wiki/A
 
 #### Defined in
 
-[src/activities/activitySchema.ts:111](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L111)
+[src/activities/activitySchema.ts:111](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L111)
 
 ___
 
@@ -210,7 +210,7 @@ Returns `true` if [status](../wiki/IActivity#status) is set to [Canceled](../wik
 
 #### Defined in
 
-[src/activities/activitySchema.ts:116](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L116)
+[src/activities/activitySchema.ts:116](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L116)
 
 ___
 
@@ -222,7 +222,7 @@ Returns `true` if either [isCompleted](../wiki/IActivity#iscompleted) or [isErro
 
 #### Defined in
 
-[src/activities/activitySchema.ts:121](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L121)
+[src/activities/activitySchema.ts:121](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L121)
 
 ___
 
@@ -234,7 +234,7 @@ Returns `true` if the activity has settled with an error and the error itself ha
 
 #### Defined in
 
-[src/activities/activitySchema.ts:126](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L126)
+[src/activities/activitySchema.ts:126](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L126)
 
 ## Methods
 
@@ -252,4 +252,4 @@ A Promise that gets resolved with the activity result once the activity settles.
 
 #### Defined in
 
-[src/activities/activitySchema.ts:132](https://github.com/sledgejs/proto/blob/45a90d4/src/activities/activitySchema.ts#L132)
+[src/activities/activitySchema.ts:132](https://github.com/sledgejs/proto/blob/master/src/activities/activitySchema.ts#L132)

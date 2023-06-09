@@ -53,7 +53,7 @@ Service which manages authentication and authorization for the application.
 
 #### Defined in
 
-[src/services/auth/authService.ts:18](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L18)
+[src/services/auth/authService.ts:18](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L18)
 
 ## Properties
 
@@ -69,7 +69,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -86,7 +86,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -102,7 +102,7 @@ The qualified service name.
 
 #### Defined in
 
-[src/services/auth/authService.ts:24](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L24)
+[src/services/auth/authService.ts:24](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L24)
 
 ___
 
@@ -114,7 +114,7 @@ Reference to the object which manages the authentication and authorization state
 
 #### Defined in
 
-[src/services/auth/authService.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L29)
+[src/services/auth/authService.ts:29](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L29)
 
 ___
 
@@ -126,7 +126,7 @@ A reference to the first auth flow that was run on this service.
 
 #### Defined in
 
-[src/services/auth/authService.ts:55](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L55)
+[src/services/auth/authService.ts:55](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L55)
 
 ___
 
@@ -138,7 +138,7 @@ A reference to the current auth flow that is currently running on this service.
 
 #### Defined in
 
-[src/services/auth/authService.ts:60](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L60)
+[src/services/auth/authService.ts:60](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L60)
 
 ## Accessors
 
@@ -154,7 +154,7 @@ Gets the current `AuthContext` if there is one set on `AuthStateManager`, or `nu
 
 #### Defined in
 
-[src/services/auth/authService.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L34)
+[src/services/auth/authService.ts:34](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L34)
 
 ___
 
@@ -170,7 +170,7 @@ Gets the current `AuthPermit` if there is one set on `AuthStateManager`, or `nul
 
 #### Defined in
 
-[src/services/auth/authService.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L41)
+[src/services/auth/authService.ts:41](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L41)
 
 ___
 
@@ -186,7 +186,7 @@ Gets the current `UserIdentity` if there is one set on `AuthStateManager`, or `n
 
 #### Defined in
 
-[src/services/auth/authService.ts:48](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L48)
+[src/services/auth/authService.ts:48](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L48)
 
 ___
 
@@ -202,7 +202,7 @@ Returns `true` if a flow can be currently started on this service.
 
 #### Defined in
 
-[src/services/auth/authService.ts:65](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L65)
+[src/services/auth/authService.ts:65](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L65)
 
 ## Methods
 
@@ -225,7 +225,7 @@ registers a reference to it.
 
 #### Defined in
 
-[src/services/auth/authService.ts:73](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L73)
+[src/services/auth/authService.ts:73](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L73)
 
 ___
 
@@ -242,4 +242,4 @@ and removes the reference to it.
 
 #### Defined in
 
-[src/services/auth/authService.ts:87](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authService.ts#L87)
+[src/services/auth/authService.ts:87](https://github.com/sledgejs/proto/blob/master/src/services/auth/authService.ts#L87)

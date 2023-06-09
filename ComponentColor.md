@@ -21,7 +21,7 @@ General purpose list of component colors.
 
 #### Defined in
 
-[src/components/componentSchema.ts:5](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L5)
+[src/components/componentSchema.ts:5](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L5)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:6](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L6)
+[src/components/componentSchema.ts:6](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L6)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:7](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L7)
+[src/components/componentSchema.ts:7](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L7)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:8](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L8)
+[src/components/componentSchema.ts:8](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L8)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:9](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L9)
+[src/components/componentSchema.ts:9](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L9)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[src/components/componentSchema.ts:10](https://github.com/sledgejs/proto/blob/45a90d4/src/components/componentSchema.ts#L10)
+[src/components/componentSchema.ts:10](https://github.com/sledgejs/proto/blob/master/src/components/componentSchema.ts#L10)

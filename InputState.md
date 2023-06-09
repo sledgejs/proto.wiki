@@ -124,7 +124,7 @@ the provided arguments.
 
 #### Defined in
 
-[src/components/form/inputState.ts:42](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L42)
+[src/components/form/inputState.ts:42](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L42)
 
 ## Properties
 
@@ -136,7 +136,7 @@ The role of the input, based on which the behavior of the input will be determin
 
 #### Defined in
 
-[src/components/form/inputState.ts:58](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L58)
+[src/components/form/inputState.ts:58](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L58)
 
 ___
 
@@ -148,7 +148,7 @@ The React.Component which renders this input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:63](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L63)
+[src/components/form/inputState.ts:63](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L63)
 
 ___
 
@@ -161,7 +161,7 @@ This refers to the "id" attribute which will appear in DOM.
 
 #### Defined in
 
-[src/components/form/inputState.ts:69](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L69)
+[src/components/form/inputState.ts:69](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L69)
 
 ___
 
@@ -173,7 +173,7 @@ React ref (observable) to the DOM input element.
 
 #### Defined in
 
-[src/components/form/inputState.ts:74](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L74)
+[src/components/form/inputState.ts:74](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L74)
 
 ___
 
@@ -185,7 +185,7 @@ The properties of the input as they have been set from React.
 
 #### Defined in
 
-[src/components/form/inputState.ts:79](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L79)
+[src/components/form/inputState.ts:79](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L79)
 
 ___
 
@@ -197,7 +197,7 @@ The value of the input as it has been set from React.
 
 #### Defined in
 
-[src/components/form/inputState.ts:84](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L84)
+[src/components/form/inputState.ts:84](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L84)
 
 ___
 
@@ -210,7 +210,7 @@ and if the form is reset.
 
 #### Defined in
 
-[src/components/form/inputState.ts:90](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L90)
+[src/components/form/inputState.ts:90](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L90)
 
 ___
 
@@ -225,7 +225,7 @@ input states.
 
 #### Defined in
 
-[src/components/form/inputState.ts:98](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L98)
+[src/components/form/inputState.ts:98](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L98)
 
 ___
 
@@ -238,7 +238,7 @@ gets automatically set through the React context.
 
 #### Defined in
 
-[src/components/form/inputState.ts:150](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L150)
+[src/components/form/inputState.ts:150](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L150)
 
 ___
 
@@ -251,7 +251,7 @@ gets automatically set through the React context.
 
 #### Defined in
 
-[src/components/form/inputState.ts:156](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L156)
+[src/components/form/inputState.ts:156](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L156)
 
 ___
 
@@ -265,7 +265,7 @@ That input will contain this instance in its [innerInputs](../wiki/InputState#in
 
 #### Defined in
 
-[src/components/form/inputState.ts:163](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L163)
+[src/components/form/inputState.ts:163](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L163)
 
 ___
 
@@ -278,7 +278,7 @@ gets automatically set through the React context.
 
 #### Defined in
 
-[src/components/form/inputState.ts:169](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L169)
+[src/components/form/inputState.ts:169](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L169)
 
 ___
 
@@ -293,7 +293,7 @@ property set to this instance.
 
 #### Defined in
 
-[src/components/form/inputState.ts:177](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L177)
+[src/components/form/inputState.ts:177](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L177)
 
 ___
 
@@ -307,7 +307,7 @@ Will get applied as `<option value=""/>` in the DOM.
 
 #### Defined in
 
-[src/components/form/inputState.ts:184](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L184)
+[src/components/form/inputState.ts:184](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L184)
 
 ___
 
@@ -319,7 +319,7 @@ The last action that was applied to the input state.
 
 #### Defined in
 
-[src/components/form/inputState.ts:189](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L189)
+[src/components/form/inputState.ts:189](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L189)
 
 ___
 
@@ -331,7 +331,7 @@ Keeps track of the focus state of the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:194](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L194)
+[src/components/form/inputState.ts:194](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L194)
 
 ___
 
@@ -343,7 +343,7 @@ Keeps track of the hover state of the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:199](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L199)
+[src/components/form/inputState.ts:199](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L199)
 
 ___
 
@@ -357,7 +357,7 @@ Will get applied as `<input type="checkbox" checked />` in the DOM.
 
 #### Defined in
 
-[src/components/form/inputState.ts:206](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L206)
+[src/components/form/inputState.ts:206](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L206)
 
 ___
 
@@ -374,7 +374,7 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox#indeter
 
 #### Defined in
 
-[src/components/form/inputState.ts:213](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L213)
+[src/components/form/inputState.ts:213](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L213)
 
 ___
 
@@ -386,7 +386,7 @@ Set to `true` if the input has been changed at least once.
 
 #### Defined in
 
-[src/components/form/inputState.ts:272](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L272)
+[src/components/form/inputState.ts:272](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L272)
 
 ___
 
@@ -398,7 +398,7 @@ Set to `true` if the input has been focused at least once.
 
 #### Defined in
 
-[src/components/form/inputState.ts:277](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L277)
+[src/components/form/inputState.ts:277](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L277)
 
 ___
 
@@ -410,7 +410,7 @@ Set to `true` if the input has been blurred at least once.
 
 #### Defined in
 
-[src/components/form/inputState.ts:282](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L282)
+[src/components/form/inputState.ts:282](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L282)
 
 ___
 
@@ -422,7 +422,7 @@ Set to `true` if the parent form of the input has been submitted.
 
 #### Defined in
 
-[src/components/form/inputState.ts:287](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L287)
+[src/components/form/inputState.ts:287](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L287)
 
 ___
 
@@ -438,7 +438,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -455,7 +455,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Accessors
 
@@ -473,7 +473,7 @@ In the implementation it should override the local value.
 
 #### Defined in
 
-[src/components/form/inputState.ts:105](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L105)
+[src/components/form/inputState.ts:105](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L105)
 
 ___
 
@@ -489,7 +489,7 @@ The input array of hooks.
 
 #### Defined in
 
-[src/components/form/inputState.ts:131](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L131)
+[src/components/form/inputState.ts:131](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L131)
 
 ___
 
@@ -505,7 +505,7 @@ The input array of imperative hooks.
 
 #### Defined in
 
-[src/components/form/inputState.ts:138](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L138)
+[src/components/form/inputState.ts:138](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L138)
 
 ___
 
@@ -519,7 +519,7 @@ ___
 
 #### Defined in
 
-[src/components/form/inputState.ts:142](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L142)
+[src/components/form/inputState.ts:142](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L142)
 
 ___
 
@@ -537,7 +537,7 @@ checkbox groups, radio groups, options, etc.
 
 #### Defined in
 
-[src/components/form/inputState.ts:220](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L220)
+[src/components/form/inputState.ts:220](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L220)
 
 ___
 
@@ -559,7 +559,7 @@ The priority of the value sources is the following:
 
 #### Defined in
 
-[src/components/form/inputState.ts:243](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L243)
+[src/components/form/inputState.ts:243](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L243)
 
 ___
 
@@ -576,7 +576,7 @@ regardless of the current value.
 
 #### Defined in
 
-[src/components/form/inputState.ts:261](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L261)
+[src/components/form/inputState.ts:261](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L261)
 
 ___
 
@@ -593,7 +593,7 @@ either through the parent elements, the JSX attributes or the hook result.
 
 #### Defined in
 
-[src/components/form/inputState.ts:293](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L293)
+[src/components/form/inputState.ts:293](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L293)
 
 ___
 
@@ -609,7 +609,7 @@ Returns the label that should be displayed in the UI.
 
 #### Defined in
 
-[src/components/form/inputState.ts:305](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L305)
+[src/components/form/inputState.ts:305](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L305)
 
 ___
 
@@ -625,7 +625,7 @@ Returns the error that should be displayed in the UI.
 
 #### Defined in
 
-[src/components/form/inputState.ts:312](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L312)
+[src/components/form/inputState.ts:312](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L312)
 
 ___
 
@@ -643,7 +643,7 @@ Does not refer to any other type of visual feedback.
 
 #### Defined in
 
-[src/components/form/inputState.ts:321](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L321)
+[src/components/form/inputState.ts:321](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L321)
 
 ___
 
@@ -661,7 +661,7 @@ Does not refer to the actual message content.
 
 #### Defined in
 
-[src/components/form/inputState.ts:330](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L330)
+[src/components/form/inputState.ts:330](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L330)
 
 ___
 
@@ -678,7 +678,7 @@ and updates each time the state changes.
 
 #### Defined in
 
-[src/components/form/inputState.ts:338](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L338)
+[src/components/form/inputState.ts:338](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L338)
 
 ## Methods
 
@@ -700,7 +700,7 @@ Setter for [initialValue](../wiki/InputState#initialvalue).
 
 #### Defined in
 
-[src/components/form/inputState.ts:346](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L346)
+[src/components/form/inputState.ts:346](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L346)
 
 ___
 
@@ -722,7 +722,7 @@ Handler for the React effect which monitors the changes of the parent form, thro
 
 #### Defined in
 
-[src/components/form/inputState.ts:372](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L372)
+[src/components/form/inputState.ts:372](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L372)
 
 ___
 
@@ -738,7 +738,7 @@ Disposer for the React effect which monitors the changes of the parent form thro
 
 #### Defined in
 
-[src/components/form/inputState.ts:386](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L386)
+[src/components/form/inputState.ts:386](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L386)
 
 ___
 
@@ -760,7 +760,7 @@ Handler for the React effect which monitors the changes of the parent field thro
 
 #### Defined in
 
-[src/components/form/inputState.ts:401](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L401)
+[src/components/form/inputState.ts:401](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L401)
 
 ___
 
@@ -776,7 +776,7 @@ Disposer for the React effect which monitors the changes of the parent field thr
 
 #### Defined in
 
-[src/components/form/inputState.ts:413](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L413)
+[src/components/form/inputState.ts:413](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L413)
 
 ___
 
@@ -798,7 +798,7 @@ Handler for the React effect which monitors the changes of the parent input thro
 
 #### Defined in
 
-[src/components/form/inputState.ts:426](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L426)
+[src/components/form/inputState.ts:426](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L426)
 
 ___
 
@@ -814,7 +814,7 @@ Disposer for the React effect which monitors the changes of the parent input thr
 
 #### Defined in
 
-[src/components/form/inputState.ts:438](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L438)
+[src/components/form/inputState.ts:438](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L438)
 
 ___
 
@@ -836,7 +836,7 @@ Handler for the React effect which monitors the changes of the associated label 
 
 #### Defined in
 
-[src/components/form/inputState.ts:452](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L452)
+[src/components/form/inputState.ts:452](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L452)
 
 ___
 
@@ -852,7 +852,7 @@ Disposer for the React effect which monitors the changes of the parent / sibling
 
 #### Defined in
 
-[src/components/form/inputState.ts:464](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L464)
+[src/components/form/inputState.ts:464](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L464)
 
 ___
 
@@ -874,7 +874,7 @@ Updates the state when a `focus` event occurs on the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:477](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L477)
+[src/components/form/inputState.ts:477](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L477)
 
 ___
 
@@ -896,7 +896,7 @@ Updates the state when a `blur` event occurs on the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:488](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L488)
+[src/components/form/inputState.ts:488](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L488)
 
 ___
 
@@ -918,7 +918,7 @@ Updates the state when a `click` event occurs on the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:499](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L499)
+[src/components/form/inputState.ts:499](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L499)
 
 ___
 
@@ -940,7 +940,7 @@ Updates the state when an `invalid` event occurs on the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:525](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L525)
+[src/components/form/inputState.ts:525](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L525)
 
 ___
 
@@ -962,7 +962,7 @@ Updates the state when a `submit` event occurs on the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:534](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L534)
+[src/components/form/inputState.ts:534](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L534)
 
 ___
 
@@ -984,7 +984,7 @@ Updates the state when a `pointerenter` event occurs on the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:543](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L543)
+[src/components/form/inputState.ts:543](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L543)
 
 ___
 
@@ -1006,7 +1006,7 @@ Updates the state when a `pointerleave` event occurs on the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:553](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L553)
+[src/components/form/inputState.ts:553](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L553)
 
 ___
 
@@ -1028,7 +1028,7 @@ Attaches a child input to this instance.
 
 #### Defined in
 
-[src/components/form/inputState.ts:562](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L562)
+[src/components/form/inputState.ts:562](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L562)
 
 ___
 
@@ -1050,7 +1050,7 @@ Detaches a child input from this instance
 
 #### Defined in
 
-[src/components/form/inputState.ts:571](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L571)
+[src/components/form/inputState.ts:571](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L571)
 
 ___
 
@@ -1072,7 +1072,7 @@ Handler for changes in the React element property attributes.
 
 #### Defined in
 
-[src/components/form/inputState.ts:579](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L579)
+[src/components/form/inputState.ts:579](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L579)
 
 ___
 
@@ -1094,7 +1094,7 @@ Handler for changes in the React element value attribute.
 
 #### Defined in
 
-[src/components/form/inputState.ts:591](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L591)
+[src/components/form/inputState.ts:591](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L591)
 
 ___
 
@@ -1117,7 +1117,7 @@ applying them accordingly to the current state.
 
 #### Defined in
 
-[src/components/form/inputState.ts:604](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L604)
+[src/components/form/inputState.ts:604](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L604)
 
 ___
 
@@ -1140,7 +1140,7 @@ applying them accordingly to the current state.
 
 #### Defined in
 
-[src/components/form/inputState.ts:621](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L621)
+[src/components/form/inputState.ts:621](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L621)
 
 ___
 
@@ -1163,7 +1163,7 @@ applying them accordingly to the current state.
 
 #### Defined in
 
-[src/components/form/inputState.ts:636](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L636)
+[src/components/form/inputState.ts:636](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L636)
 
 ___
 
@@ -1186,7 +1186,7 @@ applying them accordingly to the current state.
 
 #### Defined in
 
-[src/components/form/inputState.ts:651](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L651)
+[src/components/form/inputState.ts:651](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L651)
 
 ___
 
@@ -1211,7 +1211,7 @@ applying them accordingly to the current state.
 
 #### Defined in
 
-[src/components/form/inputState.ts:671](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L671)
+[src/components/form/inputState.ts:671](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L671)
 
 ___
 
@@ -1227,4 +1227,4 @@ Fully resets the state of the input.
 
 #### Defined in
 
-[src/components/form/inputState.ts:698](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/inputState.ts#L698)
+[src/components/form/inputState.ts:698](https://github.com/sledgejs/proto/blob/master/src/components/form/inputState.ts#L698)

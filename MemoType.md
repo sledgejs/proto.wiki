@@ -19,7 +19,7 @@ The type of message to display in a [Memo](../wiki/Exports#memo) component.
 
 #### Defined in
 
-[src/components/memo/memoSchema.ts:10](https://github.com/sledgejs/proto/blob/45a90d4/src/components/memo/memoSchema.ts#L10)
+[src/components/memo/memoSchema.ts:10](https://github.com/sledgejs/proto/blob/master/src/components/memo/memoSchema.ts#L10)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[src/components/memo/memoSchema.ts:11](https://github.com/sledgejs/proto/blob/45a90d4/src/components/memo/memoSchema.ts#L11)
+[src/components/memo/memoSchema.ts:11](https://github.com/sledgejs/proto/blob/master/src/components/memo/memoSchema.ts#L11)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[src/components/memo/memoSchema.ts:12](https://github.com/sledgejs/proto/blob/45a90d4/src/components/memo/memoSchema.ts#L12)
+[src/components/memo/memoSchema.ts:12](https://github.com/sledgejs/proto/blob/master/src/components/memo/memoSchema.ts#L12)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[src/components/memo/memoSchema.ts:13](https://github.com/sledgejs/proto/blob/45a90d4/src/components/memo/memoSchema.ts#L13)
+[src/components/memo/memoSchema.ts:13](https://github.com/sledgejs/proto/blob/master/src/components/memo/memoSchema.ts#L13)

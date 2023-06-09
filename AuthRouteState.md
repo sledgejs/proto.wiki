@@ -52,7 +52,7 @@ Loads using [AuthRouteLoadTask](../wiki/AuthRouteLoadTask).
 
 #### Defined in
 
-[src/routes/auth/authRouteState.ts:16](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/auth/authRouteState.ts#L16)
+[src/routes/auth/authRouteState.ts:16](https://github.com/sledgejs/proto/blob/master/src/routes/auth/authRouteState.ts#L16)
 
 ## Properties
 
@@ -68,7 +68,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -85,7 +85,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[src/routes/auth/authRouteState.ts:21](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/auth/authRouteState.ts#L21)
+[src/routes/auth/authRouteState.ts:21](https://github.com/sledgejs/proto/blob/master/src/routes/auth/authRouteState.ts#L21)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/routes/auth/authRouteState.ts:23](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/auth/authRouteState.ts#L23)
+[src/routes/auth/authRouteState.ts:23](https://github.com/sledgejs/proto/blob/master/src/routes/auth/authRouteState.ts#L23)
 
 ## Accessors
 
@@ -133,7 +133,7 @@ BaseRouteState.flowResponse
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L40)
+[src/routes/baseRouteState.ts:40](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L40)
 
 ___
 
@@ -153,7 +153,7 @@ BaseRouteState.isLoading
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L47)
+[src/routes/baseRouteState.ts:47](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L47)
 
 ___
 
@@ -173,7 +173,7 @@ BaseRouteState.error
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L54)
+[src/routes/baseRouteState.ts:54](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L54)
 
 ___
 
@@ -194,7 +194,7 @@ BaseRouteState.abortSignal
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:64](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L64)
+[src/routes/baseRouteState.ts:64](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L64)
 
 ## Methods
 
@@ -214,7 +214,7 @@ Handler for when the React component is attached to the state.
 
 #### Defined in
 
-[src/routes/auth/authRouteState.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/auth/authRouteState.ts#L25)
+[src/routes/auth/authRouteState.ts:25](https://github.com/sledgejs/proto/blob/master/src/routes/auth/authRouteState.ts#L25)
 
 ___
 
@@ -234,4 +234,4 @@ Handler for when the React component is detached from the state.
 
 #### Defined in
 
-[src/routes/baseRouteState.ts:76](https://github.com/sledgejs/proto/blob/45a90d4/src/routes/baseRouteState.ts#L76)
+[src/routes/baseRouteState.ts:76](https://github.com/sledgejs/proto/blob/master/src/routes/baseRouteState.ts#L76)

@@ -44,7 +44,7 @@ Creates a new instance of [ServiceLoader](../wiki/ServiceLoader).
 
 #### Defined in
 
-[src/services/serviceLoader.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceLoader.ts#L19)
+[src/services/serviceLoader.ts:19](https://github.com/sledgejs/proto/blob/master/src/services/serviceLoader.ts#L19)
 
 ## Properties
 
@@ -60,7 +60,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -77,7 +77,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Methods
 
@@ -107,7 +107,7 @@ if you want to get a `Promise` that resolves when the service has been loaded.
 
 #### Defined in
 
-[src/services/serviceLoader.ts:33](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceLoader.ts#L33)
+[src/services/serviceLoader.ts:33](https://github.com/sledgejs/proto/blob/master/src/services/serviceLoader.ts#L33)
 
 ___
 
@@ -137,4 +137,4 @@ Promise will resolve when the primary call resolves.
 
 #### Defined in
 
-[src/services/serviceLoader.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceLoader.ts#L44)
+[src/services/serviceLoader.ts:44](https://github.com/sledgejs/proto/blob/master/src/services/serviceLoader.ts#L44)

@@ -28,7 +28,7 @@ If no abort signal is provided then the operation cannot be aborted.
 
 #### Defined in
 
-[src/core/types.ts:99](https://github.com/sledgejs/proto/blob/45a90d4/src/core/types.ts#L99)
+[src/core/types.ts:99](https://github.com/sledgejs/proto/blob/master/src/core/types.ts#L99)
 
 ___
 
@@ -44,7 +44,7 @@ The actual code to execute the request, wait for the response and return the res
 
 #### Defined in
 
-[src/services/api/apiRequestHelpers.ts:22](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiRequestHelpers.ts#L22)
+[src/services/api/apiRequestHelpers.ts:22](https://github.com/sledgejs/proto/blob/master/src/services/api/apiRequestHelpers.ts#L22)
 
 ___
 
@@ -60,7 +60,7 @@ The authorization mediator to be used for authorization operations.
 
 #### Defined in
 
-[src/services/api/apiRequestHelpers.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiRequestHelpers.ts#L28)
+[src/services/api/apiRequestHelpers.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/api/apiRequestHelpers.ts#L28)
 
 ___
 
@@ -76,4 +76,4 @@ ApiRequestAuthMode for more details regarding how to set this option.
 
 #### Defined in
 
-[src/services/api/apiRequestHelpers.ts:34](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiRequestHelpers.ts#L34)
+[src/services/api/apiRequestHelpers.ts:34](https://github.com/sledgejs/proto/blob/master/src/services/api/apiRequestHelpers.ts#L34)

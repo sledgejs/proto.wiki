@@ -46,7 +46,7 @@ Backing object for form labels in the application.
 
 #### Defined in
 
-[src/components/form/labelState.ts:13](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/labelState.ts#L13)
+[src/components/form/labelState.ts:13](https://github.com/sledgejs/proto/blob/master/src/components/form/labelState.ts#L13)
 
 ## Properties
 
@@ -58,7 +58,7 @@ The DOM ID of the input with which this label is associated.
 
 #### Defined in
 
-[src/components/form/labelState.ts:21](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/labelState.ts#L21)
+[src/components/form/labelState.ts:21](https://github.com/sledgejs/proto/blob/master/src/components/form/labelState.ts#L21)
 
 ___
 
@@ -70,7 +70,7 @@ The DOM ID of this label.
 
 #### Defined in
 
-[src/components/form/labelState.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/labelState.ts#L26)
+[src/components/form/labelState.ts:26](https://github.com/sledgejs/proto/blob/master/src/components/form/labelState.ts#L26)
 
 ___
 
@@ -86,7 +86,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -103,7 +103,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ## Methods
 
@@ -125,7 +125,7 @@ Sets the value of [inputId](../wiki/LabelState#inputid).
 
 #### Defined in
 
-[src/components/form/labelState.ts:31](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/labelState.ts#L31)
+[src/components/form/labelState.ts:31](https://github.com/sledgejs/proto/blob/master/src/components/form/labelState.ts#L31)
 
 ___
 
@@ -141,7 +141,7 @@ Clears the value of [inputId](../wiki/LabelState#inputid).
 
 #### Defined in
 
-[src/components/form/labelState.ts:39](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/labelState.ts#L39)
+[src/components/form/labelState.ts:39](https://github.com/sledgejs/proto/blob/master/src/components/form/labelState.ts#L39)
 
 ___
 
@@ -163,7 +163,7 @@ Sets the value of [labelId](../wiki/LabelState#labelid).
 
 #### Defined in
 
-[src/components/form/labelState.ts:47](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/labelState.ts#L47)
+[src/components/form/labelState.ts:47](https://github.com/sledgejs/proto/blob/master/src/components/form/labelState.ts#L47)
 
 ___
 
@@ -179,4 +179,4 @@ Clears the value of [labelId](../wiki/LabelState#labelid).
 
 #### Defined in
 
-[src/components/form/labelState.ts:55](https://github.com/sledgejs/proto/blob/45a90d4/src/components/form/labelState.ts#L55)
+[src/components/form/labelState.ts:55](https://github.com/sledgejs/proto/blob/master/src/components/form/labelState.ts#L55)

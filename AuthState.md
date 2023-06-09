@@ -44,7 +44,7 @@ then no other references are permitted.
 
 #### Defined in
 
-[src/services/auth/authState.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L28)
+[src/services/auth/authState.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L28)
 
 ## Properties
 
@@ -56,7 +56,7 @@ The authorization type of the current state.
 
 #### Defined in
 
-[src/services/auth/authState.ts:52](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L52)
+[src/services/auth/authState.ts:52](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L52)
 
 ___
 
@@ -69,7 +69,7 @@ is set to [Authorized](../wiki/AuthStateType#authorized).
 
 #### Defined in
 
-[src/services/auth/authState.ts:58](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L58)
+[src/services/auth/authState.ts:58](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L58)
 
 ___
 
@@ -82,7 +82,7 @@ is set to [Authorizing](../wiki/AuthStateType#authorizing).
 
 #### Defined in
 
-[src/services/auth/authState.ts:64](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L64)
+[src/services/auth/authState.ts:64](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L64)
 
 ## Accessors
 
@@ -99,7 +99,7 @@ Returns `true` if [type](../wiki/AuthState#type) is set to
 
 #### Defined in
 
-[src/services/auth/authState.ts:70](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L70)
+[src/services/auth/authState.ts:70](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L70)
 
 ___
 
@@ -116,7 +116,7 @@ Returns `true` if [type](../wiki/AuthState#type) is set to
 
 #### Defined in
 
-[src/services/auth/authState.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L78)
+[src/services/auth/authState.ts:78](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L78)
 
 ___
 
@@ -133,7 +133,7 @@ Returns `true` if [type](../wiki/AuthState#type) is set to
 
 #### Defined in
 
-[src/services/auth/authState.ts:86](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L86)
+[src/services/auth/authState.ts:86](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L86)
 
 ___
 
@@ -150,7 +150,7 @@ or [isUnauthorized](../wiki/AuthState#isunauthorized) is `true`.
 
 #### Defined in
 
-[src/services/auth/authState.ts:94](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L94)
+[src/services/auth/authState.ts:94](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L94)
 
 ___
 
@@ -166,4 +166,4 @@ Returns `true` if [isAuthorizing](../wiki/AuthState#isauthorizing) is `true`.
 
 #### Defined in
 
-[src/services/auth/authState.ts:103](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authState.ts#L103)
+[src/services/auth/authState.ts:103](https://github.com/sledgejs/proto/blob/master/src/services/auth/authState.ts#L103)

@@ -46,7 +46,7 @@ using the provided arguments.
 
 #### Defined in
 
-[src/services/notification/notification.ts:42](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notification.ts#L42)
+[src/services/notification/notification.ts:42](https://github.com/sledgejs/proto/blob/master/src/services/notification/notification.ts#L42)
 
 ## Properties
 
@@ -62,7 +62,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -79,7 +79,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -91,7 +91,7 @@ The locally unique identifier of the notification.
 
 #### Defined in
 
-[src/services/notification/notification.ts:56](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notification.ts#L56)
+[src/services/notification/notification.ts:56](https://github.com/sledgejs/proto/blob/master/src/services/notification/notification.ts#L56)
 
 ___
 
@@ -103,7 +103,7 @@ The duration after which the notification should disappear.
 
 #### Defined in
 
-[src/services/notification/notification.ts:61](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notification.ts#L61)
+[src/services/notification/notification.ts:61](https://github.com/sledgejs/proto/blob/master/src/services/notification/notification.ts#L61)
 
 ___
 
@@ -115,7 +115,7 @@ The title of the notification box.
 
 #### Defined in
 
-[src/services/notification/notification.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notification.ts#L66)
+[src/services/notification/notification.ts:66](https://github.com/sledgejs/proto/blob/master/src/services/notification/notification.ts#L66)
 
 ___
 
@@ -127,7 +127,7 @@ The content to display in the notification box.
 
 #### Defined in
 
-[src/services/notification/notification.ts:71](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notification.ts#L71)
+[src/services/notification/notification.ts:71](https://github.com/sledgejs/proto/blob/master/src/services/notification/notification.ts#L71)
 
 ___
 
@@ -139,4 +139,4 @@ The type of the notification to display.
 
 #### Defined in
 
-[src/services/notification/notification.ts:76](https://github.com/sledgejs/proto/blob/45a90d4/src/services/notification/notification.ts#L76)
+[src/services/notification/notification.ts:76](https://github.com/sledgejs/proto/blob/master/src/services/notification/notification.ts#L76)

@@ -28,7 +28,7 @@ Qualified name for all services in the application.
 
 #### Defined in
 
-[src/services/serviceSchema.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L19)
+[src/services/serviceSchema.ts:19](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L19)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L20)
+[src/services/serviceSchema.ts:20](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L20)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:21](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L21)
+[src/services/serviceSchema.ts:21](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L21)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:22](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L22)
+[src/services/serviceSchema.ts:22](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L22)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:23](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L23)
+[src/services/serviceSchema.ts:23](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L23)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:24](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L24)
+[src/services/serviceSchema.ts:24](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L24)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L25)
+[src/services/serviceSchema.ts:25](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L25)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:26](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L26)
+[src/services/serviceSchema.ts:26](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L26)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:27](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L27)
+[src/services/serviceSchema.ts:27](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L27)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L28)
+[src/services/serviceSchema.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L28)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L29)
+[src/services/serviceSchema.ts:29](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L29)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:30](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L30)
+[src/services/serviceSchema.ts:30](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L30)
 
 ___
 
@@ -148,4 +148,4 @@ ___
 
 #### Defined in
 
-[src/services/serviceSchema.ts:31](https://github.com/sledgejs/proto/blob/45a90d4/src/services/serviceSchema.ts#L31)
+[src/services/serviceSchema.ts:31](https://github.com/sledgejs/proto/blob/master/src/services/serviceSchema.ts#L31)

@@ -21,7 +21,7 @@ Qualified name for all authentication flows in the application.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:87](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L87)
+[src/services/auth/authSchema.ts:87](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L87)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:88](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L88)
+[src/services/auth/authSchema.ts:88](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L88)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:89](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L89)
+[src/services/auth/authSchema.ts:89](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L89)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:90](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L90)
+[src/services/auth/authSchema.ts:90](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L90)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:91](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L91)
+[src/services/auth/authSchema.ts:91](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L91)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:92](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L92)
+[src/services/auth/authSchema.ts:92](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L92)

@@ -88,7 +88,7 @@ used by all task implementations in the application.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L25)
+[src/tasks/baseTask.ts:25](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L25)
 
 ## Properties
 
@@ -108,7 +108,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -129,7 +129,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -141,7 +141,7 @@ Delegate which manages all the logic for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L35)
+[src/tasks/baseTask.ts:35](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L35)
 
 ___
 
@@ -157,7 +157,7 @@ Gets a locally unique identifier for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:38](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L38)
+[src/tasks/baseTask.ts:38](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L38)
 
 ___
 
@@ -173,7 +173,7 @@ Gets the user-defined label for the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:41](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L41)
+[src/tasks/baseTask.ts:41](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L41)
 
 ## Accessors
 
@@ -195,7 +195,7 @@ Otherwise `null` will be returned and the task will not be abortable.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L44)
+[src/tasks/baseTask.ts:44](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L44)
 
 ___
 
@@ -215,7 +215,7 @@ Gets a promise that resolves with the result of the task, once the task settles.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L49)
+[src/tasks/baseTask.ts:49](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L49)
 
 ___
 
@@ -235,7 +235,7 @@ Gets the status of the task.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:54](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L54)
+[src/tasks/baseTask.ts:54](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L54)
 
 ___
 
@@ -255,7 +255,7 @@ Gets the result the task settled with.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:60](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L60)
+[src/tasks/baseTask.ts:60](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L60)
 
 ___
 
@@ -275,7 +275,7 @@ Gets the value part of the result, or `null` if the Task hasn't settled or it fa
 
 #### Defined in
 
-[src/tasks/baseTask.ts:66](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L66)
+[src/tasks/baseTask.ts:66](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L66)
 
 ___
 
@@ -295,7 +295,7 @@ Gets the error part of the result, or `null` if the Task hasn't settled or it co
 
 #### Defined in
 
-[src/tasks/baseTask.ts:72](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L72)
+[src/tasks/baseTask.ts:72](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L72)
 
 ___
 
@@ -315,7 +315,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Idle](../wiki/TaskSt
 
 #### Defined in
 
-[src/tasks/baseTask.ts:78](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L78)
+[src/tasks/baseTask.ts:78](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L78)
 
 ___
 
@@ -335,7 +335,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Running](../wiki/Tas
 
 #### Defined in
 
-[src/tasks/baseTask.ts:84](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L84)
+[src/tasks/baseTask.ts:84](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L84)
 
 ___
 
@@ -355,7 +355,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Completed](../wiki/T
 
 #### Defined in
 
-[src/tasks/baseTask.ts:90](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L90)
+[src/tasks/baseTask.ts:90](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L90)
 
 ___
 
@@ -375,7 +375,7 @@ Returns `true` if [status](../wiki/ITask#status) is set to [Error](../wiki/TaskS
 
 #### Defined in
 
-[src/tasks/baseTask.ts:96](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L96)
+[src/tasks/baseTask.ts:96](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L96)
 
 ___
 
@@ -395,7 +395,7 @@ Returns `true` if either [isCompleted](../wiki/ITask#iscompleted) or [isError](.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:102](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L102)
+[src/tasks/baseTask.ts:102](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L102)
 
 ___
 
@@ -415,7 +415,7 @@ Returns `true` if the Task has settled with an error and the error itself has th
 
 #### Defined in
 
-[src/tasks/baseTask.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L108)
+[src/tasks/baseTask.ts:108](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L108)
 
 ## Methods
 
@@ -437,7 +437,7 @@ A Promise that gets resolved with the task result once the task settles.
 
 #### Defined in
 
-[src/tasks/baseTask.ts:114](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L114)
+[src/tasks/baseTask.ts:114](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L114)
 
 ___
 
@@ -451,7 +451,7 @@ ___
 
 #### Defined in
 
-[src/tasks/baseTask.ts:130](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L130)
+[src/tasks/baseTask.ts:130](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L130)
 
 ___
 
@@ -471,7 +471,7 @@ ___
 
 #### Defined in
 
-[src/tasks/baseTask.ts:132](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L132)
+[src/tasks/baseTask.ts:132](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L132)
 
 ___
 
@@ -491,4 +491,4 @@ ___
 
 #### Defined in
 
-[src/tasks/baseTask.ts:136](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/baseTask.ts#L136)
+[src/tasks/baseTask.ts:136](https://github.com/sledgejs/proto/blob/master/src/tasks/baseTask.ts#L136)

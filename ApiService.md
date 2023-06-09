@@ -57,7 +57,7 @@ There is also support for file uploads with progress monitoring.
 
 #### Defined in
 
-[src/services/api/apiService.ts:30](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L30)
+[src/services/api/apiService.ts:30](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L30)
 
 ## Properties
 
@@ -73,7 +73,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -90,7 +90,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[src/services/api/apiService.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L28)
+[src/services/api/apiService.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L28)
 
 ___
 
@@ -116,7 +116,7 @@ Reference to the Apollo cache instance.
 
 #### Defined in
 
-[src/services/api/apiService.ts:44](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L44)
+[src/services/api/apiService.ts:44](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L44)
 
 ___
 
@@ -128,7 +128,7 @@ Reference to the Apollo client instance.
 
 #### Defined in
 
-[src/services/api/apiService.ts:49](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L49)
+[src/services/api/apiService.ts:49](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L49)
 
 ## Accessors
 
@@ -146,7 +146,7 @@ and a token has been set.
 
 #### Defined in
 
-[src/services/api/apiService.ts:56](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L56)
+[src/services/api/apiService.ts:56](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L56)
 
 ## Methods
 
@@ -176,7 +176,7 @@ This method does not run the task, it only returns it.
 
 #### Defined in
 
-[src/services/api/apiService.ts:155](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L155)
+[src/services/api/apiService.ts:155](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L155)
 
 ___
 
@@ -206,7 +206,7 @@ runs it and returns its result.
 
 #### Defined in
 
-[src/services/api/apiService.ts:174](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L174)
+[src/services/api/apiService.ts:174](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L174)
 
 ___
 
@@ -236,7 +236,7 @@ This method does not run the mutation, it only returns it.
 
 #### Defined in
 
-[src/services/api/apiService.ts:188](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L188)
+[src/services/api/apiService.ts:188](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L188)
 
 ___
 
@@ -266,7 +266,7 @@ runs it and returns its result.
 
 #### Defined in
 
-[src/services/api/apiService.ts:207](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L207)
+[src/services/api/apiService.ts:207](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L207)
 
 ___
 
@@ -296,7 +296,7 @@ This method does not start the subscription, it only returns it.
 
 #### Defined in
 
-[src/services/api/apiService.ts:222](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L222)
+[src/services/api/apiService.ts:222](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L222)
 
 ___
 
@@ -326,7 +326,7 @@ starts it and returns the `Observable` associated with the subscription.
 
 #### Defined in
 
-[src/services/api/apiService.ts:241](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L241)
+[src/services/api/apiService.ts:241](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L241)
 
 ___
 
@@ -342,7 +342,7 @@ Evicts the Apollo cache.
 
 #### Defined in
 
-[src/services/api/apiService.ts:252](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L252)
+[src/services/api/apiService.ts:252](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L252)
 
 ___
 
@@ -359,4 +359,4 @@ with the authentication state.
 
 #### Defined in
 
-[src/services/api/apiService.ts:260](https://github.com/sledgejs/proto/blob/45a90d4/src/services/api/apiService.ts#L260)
+[src/services/api/apiService.ts:260](https://github.com/sledgejs/proto/blob/master/src/services/api/apiService.ts#L260)

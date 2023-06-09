@@ -56,7 +56,7 @@ Creates a new instance of the [AuthStateManager](../wiki/AuthStateManager) class
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:25](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L25)
+[src/services/auth/authStateManager.ts:25](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L25)
 
 ## Properties
 
@@ -72,7 +72,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -89,7 +89,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -101,7 +101,7 @@ The current [AuthState](../wiki/AuthState) set for the application.
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:40](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L40)
+[src/services/auth/authStateManager.ts:40](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L40)
 
 ## Accessors
 
@@ -118,7 +118,7 @@ using [AuthState.context](../wiki/AuthState#context).
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:46](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L46)
+[src/services/auth/authStateManager.ts:46](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L46)
 
 ___
 
@@ -135,7 +135,7 @@ each time one is pushed to the application.
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:56](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L56)
+[src/services/auth/authStateManager.ts:56](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L56)
 
 ## Methods
 
@@ -152,7 +152,7 @@ Identical to [context](../wiki/AuthStateManager#context), but traces the call in
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:64](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L64)
+[src/services/auth/authStateManager.ts:64](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L64)
 
 ___
 
@@ -174,7 +174,7 @@ Pushes a new [AuthState](../wiki/AuthState) of the [Authorized](../wiki/AuthStat
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:73](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L73)
+[src/services/auth/authStateManager.ts:73](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L73)
 
 ___
 
@@ -190,7 +190,7 @@ Pushes a new [AuthState](../wiki/AuthState) of the [Unauthorized](../wiki/AuthSt
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:83](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L83)
+[src/services/auth/authStateManager.ts:83](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L83)
 
 ___
 
@@ -212,7 +212,7 @@ Pushes a new [AuthState](../wiki/AuthState) of the [Authorizing](../wiki/AuthSta
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:95](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L95)
+[src/services/auth/authStateManager.ts:95](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L95)
 
 ___
 
@@ -235,4 +235,4 @@ is pushed to the current application.
 
 #### Defined in
 
-[src/services/auth/authStateManager.ts:108](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authStateManager.ts#L108)
+[src/services/auth/authStateManager.ts:108](https://github.com/sledgejs/proto/blob/master/src/services/auth/authStateManager.ts#L108)

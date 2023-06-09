@@ -44,7 +44,7 @@ Creates a new instance of [ResourceService](../wiki/ResourceService).
 
 #### Defined in
 
-[src/services/resource/resourceService.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceService.ts#L20)
+[src/services/resource/resourceService.ts:20](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceService.ts#L20)
 
 ## Properties
 
@@ -60,7 +60,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -77,7 +77,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -93,7 +93,7 @@ The qualified service name.
 
 #### Defined in
 
-[src/services/resource/resourceService.ts:28](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceService.ts#L28)
+[src/services/resource/resourceService.ts:28](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceService.ts#L28)
 
 ## Methods
 
@@ -116,4 +116,4 @@ Loads and injects a script into the web page.
 
 #### Defined in
 
-[src/services/resource/resourceService.ts:33](https://github.com/sledgejs/proto/blob/45a90d4/src/services/resource/resourceService.ts#L33)
+[src/services/resource/resourceService.ts:33](https://github.com/sledgejs/proto/blob/master/src/services/resource/resourceService.ts#L33)

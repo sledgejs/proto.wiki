@@ -21,7 +21,7 @@ The task has not been started yet.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:14](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L14)
+[src/tasks/taskSchema.ts:14](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L14)
 
 ___
 
@@ -33,7 +33,7 @@ The task has been started but it hasn't settled yet.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:19](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L19)
+[src/tasks/taskSchema.ts:19](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L19)
 
 ___
 
@@ -45,7 +45,7 @@ The task completed successfully, no error has occurred and a value has been set.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:24](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L24)
+[src/tasks/taskSchema.ts:24](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L24)
 
 ___
 
@@ -57,4 +57,4 @@ The task failed with an unrecoverable error.
 
 #### Defined in
 
-[src/tasks/taskSchema.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/tasks/taskSchema.ts#L29)
+[src/tasks/taskSchema.ts:29](https://github.com/sledgejs/proto/blob/master/src/tasks/taskSchema.ts#L29)

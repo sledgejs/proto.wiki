@@ -25,7 +25,7 @@ For accessing public routes the user can be authorized with either type of `Auth
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:61](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L61)
+[src/services/auth/authSchema.ts:61](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L61)
 
 ___
 
@@ -41,7 +41,7 @@ For public pages the user should still be authorized using an
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:70](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L70)
+[src/services/auth/authSchema.ts:70](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L70)
 
 ___
 
@@ -58,4 +58,4 @@ login or reauthorization flows.
 
 #### Defined in
 
-[src/services/auth/authSchema.ts:80](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authSchema.ts#L80)
+[src/services/auth/authSchema.ts:80](https://github.com/sledgejs/proto/blob/master/src/services/auth/authSchema.ts#L80)

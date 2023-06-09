@@ -34,7 +34,7 @@ This object is immutable using `Object.freeze`.
 
 #### Defined in
 
-[src/services/auth/authPermit.ts:69](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authPermit.ts#L69)
+[src/services/auth/authPermit.ts:69](https://github.com/sledgejs/proto/blob/master/src/services/auth/authPermit.ts#L69)
 
 ___
 
@@ -51,7 +51,7 @@ there would be multiple tokens defined (ID token, access token, refresh token).
 
 #### Defined in
 
-[src/services/auth/authPermit.ts:77](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authPermit.ts#L77)
+[src/services/auth/authPermit.ts:77](https://github.com/sledgejs/proto/blob/master/src/services/auth/authPermit.ts#L77)
 
 ___
 
@@ -63,7 +63,7 @@ The expiration timestamp, in milliseconds, of the sample JWT token.
 
 #### Defined in
 
-[src/services/auth/authPermit.ts:82](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authPermit.ts#L82)
+[src/services/auth/authPermit.ts:82](https://github.com/sledgejs/proto/blob/master/src/services/auth/authPermit.ts#L82)
 
 ___
 
@@ -75,7 +75,7 @@ The sample payload of the sample JWT token.
 
 #### Defined in
 
-[src/services/auth/authPermit.ts:87](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authPermit.ts#L87)
+[src/services/auth/authPermit.ts:87](https://github.com/sledgejs/proto/blob/master/src/services/auth/authPermit.ts#L87)
 
 ## Accessors
 
@@ -91,7 +91,7 @@ Returns `true` if the current sample token is still valid (not expired).
 
 #### Defined in
 
-[src/services/auth/authPermit.ts:92](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authPermit.ts#L92)
+[src/services/auth/authPermit.ts:92](https://github.com/sledgejs/proto/blob/master/src/services/auth/authPermit.ts#L92)
 
 ___
 
@@ -107,7 +107,7 @@ Returns `true` if the permit is still valid (no token has expired).
 
 #### Defined in
 
-[src/services/auth/authPermit.ts:99](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authPermit.ts#L99)
+[src/services/auth/authPermit.ts:99](https://github.com/sledgejs/proto/blob/master/src/services/auth/authPermit.ts#L99)
 
 ## Methods
 
@@ -129,4 +129,4 @@ Creates a new instance of AuthPermit or returns an error if the data is invalid.
 
 #### Defined in
 
-[src/services/auth/authPermit.ts:59](https://github.com/sledgejs/proto/blob/45a90d4/src/services/auth/authPermit.ts#L59)
+[src/services/auth/authPermit.ts:59](https://github.com/sledgejs/proto/blob/master/src/services/auth/authPermit.ts#L59)

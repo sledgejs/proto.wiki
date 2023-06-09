@@ -50,7 +50,7 @@ Creates a new instance of [HistoryManager](../wiki/HistoryManager).
 
 #### Defined in
 
-[src/services/routing/historyManager.ts:20](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/historyManager.ts#L20)
+[src/services/routing/historyManager.ts:20](https://github.com/sledgejs/proto/blob/master/src/services/routing/historyManager.ts#L20)
 
 ## Properties
 
@@ -66,7 +66,7 @@ The [Kernel](../wiki/Kernel) which is referenced by this `Node`.
 
 #### Defined in
 
-[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L29)
+[src/kernel/node.ts:29](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L29)
 
 ___
 
@@ -83,7 +83,7 @@ Should be use for diagnostics or it can be used as a key if needed.
 
 #### Defined in
 
-[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/45a90d4/src/kernel/node.ts#L35)
+[src/kernel/node.ts:35](https://github.com/sledgejs/proto/blob/master/src/kernel/node.ts#L35)
 
 ___
 
@@ -97,7 +97,7 @@ used to register new visits.
 
 #### Defined in
 
-[src/services/routing/historyManager.ts:48](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/historyManager.ts#L48)
+[src/services/routing/historyManager.ts:48](https://github.com/sledgejs/proto/blob/master/src/services/routing/historyManager.ts#L48)
 
 ___
 
@@ -111,7 +111,7 @@ used to register new visits.
 
 #### Defined in
 
-[src/services/routing/historyManager.ts:55](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/historyManager.ts#L55)
+[src/services/routing/historyManager.ts:55](https://github.com/sledgejs/proto/blob/master/src/services/routing/historyManager.ts#L55)
 
 ___
 
@@ -123,7 +123,7 @@ Gets the [RouteContext](../wiki/Exports#routecontext) representing the initial v
 
 #### Defined in
 
-[src/services/routing/historyManager.ts:60](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/historyManager.ts#L60)
+[src/services/routing/historyManager.ts:60](https://github.com/sledgejs/proto/blob/master/src/services/routing/historyManager.ts#L60)
 
 ## Accessors
 
@@ -139,7 +139,7 @@ Gets the current [RouteContext](../wiki/Exports#routecontext) representing the c
 
 #### Defined in
 
-[src/services/routing/historyManager.ts:65](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/historyManager.ts#L65)
+[src/services/routing/historyManager.ts:65](https://github.com/sledgejs/proto/blob/master/src/services/routing/historyManager.ts#L65)
 
 ## Methods
 
@@ -162,4 +162,4 @@ Registers a new visit and adds it to the history.
 
 #### Defined in
 
-[src/services/routing/historyManager.ts:74](https://github.com/sledgejs/proto/blob/45a90d4/src/services/routing/historyManager.ts#L74)
+[src/services/routing/historyManager.ts:74](https://github.com/sledgejs/proto/blob/master/src/services/routing/historyManager.ts#L74)
